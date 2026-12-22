@@ -1,0 +1,35 @@
+{
+  "network": "sepolia",
+  "chainId": 11155111,
+  "block": 12391489,
+  "roles": {
+    "admin": "0x5300ca0a44674c6D73B803D855b4bbfA862330Dd",
+    "treasury": "0x5300ca0a44674c6D73B803D855b4bbfA862330Dd",
+    "arbiter": "0x5300ca0a44674c6D73B803D855b4bbfA862330Dd",
+    "pauser": "0x5300ca0a44674c6D73B803D855b4bbfA862330Dd"
+  },
+  "contracts": {
+    "PaymentToken": {
+      "address": "0xf4F753244D1A909D4d46c9d4434DBaFcf2063A38",
+      "args": [
+        "0x5300ca0a44674c6D73B803D855b4bbfA862330Dd"
+      ]
+    },
+    "UserRegistry": {
+      "address": "0x4c98BE479a471D8C2208DBA170D442109B3e18f3",
+      "args": [
+        "0x5300ca0a44674c6D73B803D855b4bbfA862330Dd"
+      ]
+    },
+    "Escrow": {
+      "address": "0x32A7F04f622AF5347c3748fe3486014A02D65381",
+      "args": [
+        "0x5300ca0a44674c6D73B803D855b4bbfA862330Dd",
+        "0xf4F753244D1A909D4d46c9d4434DBaFcf2063A38",
+        "0x4c98BE479a471D8C2208DBA170D442109B3e18f3",
+        "0x5300ca0a44674c6D73B803D855b4bbfA862330Dd",
+        100
+      ]
+    }
+  }
+}
