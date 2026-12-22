@@ -1,0 +1,32 @@
+name: CI
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  pz1:
+    runs-on: ubuntu-latest
+    defaults: { run: { working-directory: pz1 } }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 24 }
+      - run: npm test
+      - run: npm run attacks
+  pz2:
+    runs-on: ubuntu-latest
+    defaults: { run: { working-directory: pz2 } }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 24, cache: npm, cache-dependency-path: pz2/package-lock.json }
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: npm ci
+      - run: npm test
+      - run: npm run coverage
+      - run: npm run coverage:branches
+      - run: |
+          pip install slither-analyzer==0.11.6
+          solc-select install 0.8.28
+          solc-select use 0.8.28
+      - run: npm run slither

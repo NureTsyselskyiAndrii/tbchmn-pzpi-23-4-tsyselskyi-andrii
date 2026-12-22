@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ескроу: безпечна оплата послуг</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<main>
+<header><h1>Ескроу</h1><span id="network" class="muted"></span><div class="row"><code id="account"></code><button id="connect" class="main">Підключити MetaMask</button></div></header>
+<section id="notice" role="status"></section>
+<div class="columns">
+<section><h2>Угоди</h2><div id="deals"><p class="muted">Підключіть гаманець, щоб побачити угоди.</p></div><button id="more" hidden>Показати ще</button></section>
+<div class="side">
+<section id="profile" hidden></section>
+<section id="new" hidden><h2>Нова угода</h2>
+<form id="create">
+<label>Адреса виконавця<input name="contractor" required pattern="0x[0-9a-fA-F]{40}" placeholder="0x…"></label>
+<div class="pair"><label>Сума, SRV<input name="amount" required inputmode="decimal" pattern="[0-9]+([.][0-9]{1,18})?"></label><label>Строк, днів<input name="days" type="number" min="1" max="365" value="7" required></label></div>
+<label>Умови<input name="terms" required maxlength="250"></label>
+<button class="main">Внести депозит</button>
+</form></section>
+<section id="relay" hidden><h2>Прийняття за підписом</h2>
+<form id="relayForm"><label>Підписане рішення замовника<input name="message" required></label><button>Подати і сплатити газ</button></form></section>
+<section><h2>Історія операцій</h2><ul id="history"></ul></section>
+</div>
+</div>
+</main>
+<script type="module" src="/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,10 @@
+node_modules
+artifacts
+cache
+coverage
+types
+data
+.env
+.branch-coverage
+deployments/localhost.json
+*.log

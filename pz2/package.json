@@ -1,0 +1,28 @@
+{
+  "name": "escrow-dapp",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "build": "hardhat build",
+    "test": "hardhat test mocha",
+    "coverage": "hardhat test mocha --coverage",
+    "coverage:branches": "node scripts/branch-coverage.ts",
+    "gas": "hardhat test mocha --gas-stats",
+    "slither": "node scripts/slither.ts",
+    "node": "hardhat node",
+    "deploy:local": "hardhat run scripts/deploy.ts --network localhost",
+    "deploy:sepolia": "hardhat run scripts/deploy.ts --network sepolia",
+    "verify:sepolia": "hardhat run scripts/verify.ts --network sepolia",
+    "web": "node server/index.ts"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox-mocha-ethers": "4.0.0",
+    "@openzeppelin/contracts": "5.6.1",
+    "ethers": "6.18.0",
+    "hardhat": "3.25.0"
+  }
+}
