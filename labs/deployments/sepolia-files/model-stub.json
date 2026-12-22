@@ -1,0 +1,5 @@
+{
+  "name": "missed-share-stub",
+  "version": 1,
+  "rule": "target = 10000 - 20000 * missed / duties"
+}

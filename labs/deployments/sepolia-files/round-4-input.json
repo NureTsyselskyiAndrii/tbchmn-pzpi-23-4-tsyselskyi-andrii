@@ -1,0 +1,32 @@
+{
+  "round": 4,
+  "epoch": 20,
+  "modelHash": "0xef64ef534f0640507760f24cae9b2378fa7a2f43a0bf4c6c49ca3f595653fcb0",
+  "validators": [
+    {
+      "id": 1,
+      "duties": 200,
+      "missed": 3
+    },
+    {
+      "id": 2,
+      "duties": 200,
+      "missed": 0
+    },
+    {
+      "id": 3,
+      "duties": 200,
+      "missed": 94
+    },
+    {
+      "id": 4,
+      "duties": 200,
+      "missed": 3
+    },
+    {
+      "id": 5,
+      "duties": 200,
+      "missed": 2
+    }
+  ]
+}

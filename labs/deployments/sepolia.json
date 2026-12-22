@@ -1,0 +1,43 @@
+{
+  "network": "sepolia",
+  "chainId": 11155111,
+  "block": 12392502,
+  "roles": {
+    "admin": "0x5300ca0a44674c6D73B803D855b4bbfA862330Dd",
+    "oracle": "0x9254cDF3D2246B99614695eC62DC4d3485463e9F",
+    "arbiter": "0x431173b9974CBb80688828002Ad839557a28FeF6",
+    "treasury": "0x5300ca0a44674c6D73B803D855b4bbfA862330Dd"
+  },
+  "contracts": {
+    "ProposerSelector": {
+      "address": "0x1c097E123ee3F9173d7F532eA17B4460BAa8836c",
+      "args": [
+        "0x5300ca0a44674c6D73B803D855b4bbfA862330Dd",
+        "0x9254cDF3D2246B99614695eC62DC4d3485463e9F",
+        24,
+        5
+      ]
+    },
+    "StakeManager": {
+      "address": "0x1ddc8382b444278811c8eFdA670c613941362830",
+      "args": [
+        "0x5300ca0a44674c6D73B803D855b4bbfA862330Dd",
+        "0x1c097E123ee3F9173d7F532eA17B4460BAa8836c",
+        "0x5300ca0a44674c6D73B803D855b4bbfA862330Dd",
+        "1000000",
+        600
+      ]
+    },
+    "SlashingCourt": {
+      "address": "0x2e7300fEDC19bF73837f054fC4dE441d14925f86",
+      "args": [
+        "0x5300ca0a44674c6D73B803D855b4bbfA862330Dd",
+        "0x1ddc8382b444278811c8eFdA670c613941362830",
+        "0x1c097E123ee3F9173d7F532eA17B4460BAa8836c",
+        3600,
+        3600,
+        20
+      ]
+    }
+  }
+}

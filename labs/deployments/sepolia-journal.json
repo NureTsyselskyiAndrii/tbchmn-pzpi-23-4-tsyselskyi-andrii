@@ -1,0 +1,353 @@
+[
+  {
+    "step": "Розгортання ProposerSelector",
+    "hash": "0x9681d36339dfd8acf644199c43a634580971253e8d219d92b5257a68243eeda3",
+    "from": "0x5300ca0a44674c6D73B803D855b4bbfA862330Dd",
+    "nonce": 13,
+    "block": 12392502,
+    "gas": 16082453,
+    "status": 1
+  },
+  {
+    "step": "Розгортання StakeManager",
+    "hash": "0x363e4058aa10dd465d9159343c9288fcf10ce4da202fe74e73c1f3901eb14ebd",
+    "from": "0x5300ca0a44674c6D73B803D855b4bbfA862330Dd",
+    "nonce": 14,
+    "block": 12392504,
+    "gas": 14809101,
+    "status": 1
+  },
+  {
+    "step": "Розгортання SlashingCourt",
+    "hash": "0x267086e33cf9080cb1f9f8d72416d5ef0a436e81bd58345c603eba61941e86d5",
+    "from": "0x5300ca0a44674c6D73B803D855b4bbfA862330Dd",
+    "nonce": 15,
+    "block": 12392506,
+    "gas": 12508023,
+    "status": 1
+  },
+  {
+    "step": "Роль STAKE_ROLE",
+    "hash": "0x9ea1188e60ed7b6020f65ab6b4b8799813631f0ae507b5347ca9affaabaf9fa1",
+    "from": "0x5300ca0a44674c6D73B803D855b4bbfA862330Dd",
+    "nonce": 16,
+    "block": 12392508,
+    "gas": 133480,
+    "status": 1
+  },
+  {
+    "step": "Роль MODEL_ADMIN_ROLE",
+    "hash": "0x59dacd76045454f9a5987444f5b681271d2efa46998af050241389ca7bd903c6",
+    "from": "0x5300ca0a44674c6D73B803D855b4bbfA862330Dd",
+    "nonce": 17,
+    "block": 12392510,
+    "gas": 133480,
+    "status": 1
+  },
+  {
+    "step": "Роль PAUSER_ROLE",
+    "hash": "0x0864aa1b81947b259e07d7fbd07cae9e22a7213ef3d299986041b2f168ba130c",
+    "from": "0x5300ca0a44674c6D73B803D855b4bbfA862330Dd",
+    "nonce": 18,
+    "block": 12392512,
+    "gas": 133480,
+    "status": 1
+  },
+  {
+    "step": "Роль COURT_ROLE",
+    "hash": "0x22e21d87083e2055877423b325b0f2db39d3e8d818fe849a4b932e9a799e9a4b",
+    "from": "0x5300ca0a44674c6D73B803D855b4bbfA862330Dd",
+    "nonce": 19,
+    "block": 12392514,
+    "gas": 133412,
+    "status": 1
+  },
+  {
+    "step": "Роль PAUSER_ROLE (стейк)",
+    "hash": "0xec105f4049191561deaa8c97b252829fd33d2e6e8600bdf24e370380fb704650",
+    "from": "0x5300ca0a44674c6D73B803D855b4bbfA862330Dd",
+    "nonce": 20,
+    "block": 12392516,
+    "gas": 133412,
+    "status": 1
+  },
+  {
+    "step": "Роль ARBITER_ROLE",
+    "hash": "0x240da8b27e194b5b04dcd5ee2892a812fa7567f7ad2a75aca22784d3fe487793",
+    "from": "0x5300ca0a44674c6D73B803D855b4bbfA862330Dd",
+    "nonce": 21,
+    "block": 12392518,
+    "gas": 133478,
+    "status": 1
+  },
+  {
+    "step": "Кошти: оракул",
+    "hash": "0xe47224ed638f8e4a8c0d4cc65c96d34c667077f0485ca1ea3ffd065b2a0136e0",
+    "from": "0x5300ca0a44674c6D73B803D855b4bbfA862330Dd",
+    "nonce": 22,
+    "block": 12392520,
+    "gas": 204600,
+    "status": 1
+  },
+  {
+    "step": "Кошти: арбітр",
+    "hash": "0x11daffb549d1b47cdd9925d26f8619d7e2eb64ad22a3d54333176a3bf916295a",
+    "from": "0x5300ca0a44674c6D73B803D855b4bbfA862330Dd",
+    "nonce": 23,
+    "block": 12392522,
+    "gas": 204600,
+    "status": 1
+  },
+  {
+    "step": "Кошти: повідомник",
+    "hash": "0x8e69b4634477dcca15183212d68418bc689859a087643bbda5cf8fd544dd71c1",
+    "from": "0x5300ca0a44674c6D73B803D855b4bbfA862330Dd",
+    "nonce": 24,
+    "block": 12392524,
+    "gas": 204600,
+    "status": 1
+  },
+  {
+    "step": "Кошти: власник валідаторів",
+    "hash": "0x46fce10ef85f654b5af141eeee2c073e5288598a7010540b9946e61406899705",
+    "from": "0x5300ca0a44674c6D73B803D855b4bbfA862330Dd",
+    "nonce": 25,
+    "block": 12392526,
+    "gas": 204600,
+    "status": 1
+  },
+  {
+    "step": "Реєстрація моделі",
+    "hash": "0xed9f112229c2aabafbd7f4a890b0dd70a119f741eb096c388da46ee1a09836dc",
+    "from": "0x5300ca0a44674c6D73B803D855b4bbfA862330Dd",
+    "nonce": 26,
+    "block": 12392528,
+    "gas": 463660,
+    "status": 1
+  },
+  {
+    "step": "Активація моделі",
+    "hash": "0x1f69f6ae9db0a4813ffe75d3c34aa32a52eff04e669a3acaef4dbcc5e87a61c5",
+    "from": "0x5300ca0a44674c6D73B803D855b4bbfA862330Dd",
+    "nonce": 27,
+    "block": 12392530,
+    "gas": 131839,
+    "status": 1
+  },
+  {
+    "step": "Реєстрація валідатора 1",
+    "hash": "0xe76e70be06d31850365d2f916b667d303db3f73c281cab70b5d835b8bc29d880",
+    "from": "0x7580Cee239990aDC5b8F8CCB03ffb8bbAE5db7Ed",
+    "nonce": 0,
+    "block": 12392532,
+    "gas": 1699640,
+    "status": 1
+  },
+  {
+    "step": "Реєстрація валідатора 2",
+    "hash": "0x88ebfe315e4093b9790a391511d5a173ed330b4b3f08a3efd803c0e9b4780795",
+    "from": "0x7580Cee239990aDC5b8F8CCB03ffb8bbAE5db7Ed",
+    "nonce": 1,
+    "block": 12392534,
+    "gas": 720428,
+    "status": 1
+  },
+  {
+    "step": "Реєстрація валідатора 3",
+    "hash": "0x3da946e6bc381d12255dcad8bd6db1b56715f76be80e33f9b18c3ff2dd74b840",
+    "from": "0x7580Cee239990aDC5b8F8CCB03ffb8bbAE5db7Ed",
+    "nonce": 2,
+    "block": 12392536,
+    "gas": 622520,
+    "status": 1
+  },
+  {
+    "step": "Реєстрація валідатора 4",
+    "hash": "0x932a988e73795cae6ec3b0851482efeb48f331aa0af62387f94c76d90ca5f730",
+    "from": "0x7580Cee239990aDC5b8F8CCB03ffb8bbAE5db7Ed",
+    "nonce": 3,
+    "block": 12392538,
+    "gas": 818360,
+    "status": 1
+  },
+  {
+    "step": "Реєстрація валідатора 5",
+    "hash": "0xbe9f222b38f0a5b09e4f1f368d76fde217ecc7287b91a2fdf8cc02f094dd0616",
+    "from": "0x7580Cee239990aDC5b8F8CCB03ffb8bbAE5db7Ed",
+    "nonce": 4,
+    "block": 12392540,
+    "gas": 622520,
+    "status": 1
+  },
+  {
+    "step": "Рішення оракула, раунд 1",
+    "hash": "0x8ebd2b5a897ed65548d766a98ad935abf92faca9129d46f96b75ade2439cfcc8",
+    "from": "0x9254cDF3D2246B99614695eC62DC4d3485463e9F",
+    "nonce": 0,
+    "block": 12392542,
+    "gas": 782854,
+    "status": 1
+  },
+  {
+    "step": "Рішення оракула, раунд 2",
+    "hash": "0x2111887fa988738e03a0a7ac880538f34145cd6f9687fbc29d70a203902b1373",
+    "from": "0x9254cDF3D2246B99614695eC62DC4d3485463e9F",
+    "nonce": 1,
+    "block": 12392544,
+    "gas": 782854,
+    "status": 1
+  },
+  {
+    "step": "Рішення оракула, раунд 3",
+    "hash": "0xd41babc34bd3c04063ddd0fd4bd974cb7835778027e4af81aa39547b57bd9c58",
+    "from": "0x9254cDF3D2246B99614695eC62DC4d3485463e9F",
+    "nonce": 2,
+    "block": 12392546,
+    "gas": 782798,
+    "status": 1
+  },
+  {
+    "step": "Рішення оракула, раунд 4",
+    "hash": "0x519bb9f0e3afac1e4a8869b5bf363c1ebb919a03b31accff1955ba220244b6aa",
+    "from": "0x9254cDF3D2246B99614695eC62DC4d3485463e9F",
+    "nonce": 3,
+    "block": 12392548,
+    "gas": 782806,
+    "status": 1
+  },
+  {
+    "step": "Запит на вихід",
+    "hash": "0x84b58e6c3bad46ae27adb88c84cc516703a9d32c5391b3f5cf108c9cd010563c",
+    "from": "0x7580Cee239990aDC5b8F8CCB03ffb8bbAE5db7Ed",
+    "nonce": 5,
+    "block": 12392550,
+    "gas": 190581,
+    "status": 1
+  },
+  {
+    "step": "Початок епохи",
+    "hash": "0x60fb81b56f6c435cf7cc1c612532ab1ff11e25431ff794a1fc824b4472cbe1bf",
+    "from": "0x7580Cee239990aDC5b8F8CCB03ffb8bbAE5db7Ed",
+    "nonce": 6,
+    "block": 12392552,
+    "gas": 127811,
+    "status": 1
+  },
+  {
+    "step": "Вибір автора, слот 0",
+    "hash": "0xca743b84e06b61d349a91585c2bd5bcc8d088efc71b4897244de2fc0e3d32c22",
+    "from": "0x7580Cee239990aDC5b8F8CCB03ffb8bbAE5db7Ed",
+    "nonce": 7,
+    "block": 12392554,
+    "gas": 265948,
+    "status": 1
+  },
+  {
+    "step": "Вибір автора, слот 1",
+    "hash": "0xf239683ed613cfd66f303ee4b2f66370f7d2169d995dd8ba78acd9c3ef19dc03",
+    "from": "0x7580Cee239990aDC5b8F8CCB03ffb8bbAE5db7Ed",
+    "nonce": 8,
+    "block": 12392556,
+    "gas": 156165,
+    "status": 1
+  },
+  {
+    "step": "Вибір автора, слот 2",
+    "hash": "0x31099d5b6dba424dc8eb6b7925216c684199497b0bfbd097554c8d4d04245a26",
+    "from": "0x7580Cee239990aDC5b8F8CCB03ffb8bbAE5db7Ed",
+    "nonce": 9,
+    "block": 12392558,
+    "gas": 156313,
+    "status": 1
+  },
+  {
+    "step": "Вибір автора, слот 3",
+    "hash": "0x62354f4065d208f9c650a4d7b15a6e092260ae39d422f0a0564f3f079f4da297",
+    "from": "0x7580Cee239990aDC5b8F8CCB03ffb8bbAE5db7Ed",
+    "nonce": 10,
+    "block": 12392560,
+    "gas": 156165,
+    "status": 1
+  },
+  {
+    "step": "Вибір автора, слот 4",
+    "hash": "0x4e3b6e721c10f4ae60391d7cda36f2d73d3c94e0322d8b1bd985dc4033899596",
+    "from": "0x7580Cee239990aDC5b8F8CCB03ffb8bbAE5db7Ed",
+    "nonce": 11,
+    "block": 12392562,
+    "gas": 156165,
+    "status": 1
+  },
+  {
+    "step": "Вибір автора, слот 5",
+    "hash": "0x8533df26cf4835ac150c75f9fe58ff51498ba2847055eb19e8a38d8d64f60c76",
+    "from": "0x7580Cee239990aDC5b8F8CCB03ffb8bbAE5db7Ed",
+    "nonce": 12,
+    "block": 12392564,
+    "gas": 156165,
+    "status": 1
+  },
+  {
+    "step": "Вибір автора, слот 6",
+    "hash": "0x14b46d87e2077bc435a474cf90ea3f28f91333d7d4621e687cd0b3b7db158802",
+    "from": "0x7580Cee239990aDC5b8F8CCB03ffb8bbAE5db7Ed",
+    "nonce": 13,
+    "block": 12392566,
+    "gas": 156165,
+    "status": 1
+  },
+  {
+    "step": "Вибір автора, слот 7",
+    "hash": "0x629945b321f999ccf681086f3a990d9bd4c7cc0944be4f06be23fabb6035895f",
+    "from": "0x7580Cee239990aDC5b8F8CCB03ffb8bbAE5db7Ed",
+    "nonce": 14,
+    "block": 12392568,
+    "gas": 156165,
+    "status": 1
+  },
+  {
+    "step": "Доказ подвійного підпису",
+    "hash": "0xc526c92ef674033bf0d24df11bf31790efac9f9c205075ebbfe5f164729cbc91",
+    "from": "0xd52881f2DD69bc8b5Bf9D7BdE7f792526FF8F590",
+    "nonce": 0,
+    "block": 12392570,
+    "gas": 735493,
+    "status": 1
+  },
+  {
+    "step": "Апеляція",
+    "hash": "0x0e87aa9bd62c475f3d727ac9e2f1c62e4430750d5e77737e59dd3638200ad193",
+    "from": "0x7580Cee239990aDC5b8F8CCB03ffb8bbAE5db7Ed",
+    "nonce": 15,
+    "block": 12392572,
+    "gas": 162252,
+    "status": 1
+  },
+  {
+    "step": "Рішення арбітра: штраф 10 %",
+    "hash": "0x927c6b4487db8c430fd9d5dfc438ab172839662f34b7b3330ba95a9a057cec84",
+    "from": "0x431173b9974CBb80688828002Ad839557a28FeF6",
+    "nonce": 0,
+    "block": 12392574,
+    "gas": 294780,
+    "status": 1
+  },
+  {
+    "step": "Винагорода повідомника",
+    "hash": "0xaf3bf3bcc06df1e51732dcd926ff74d280f7564a008c4771653dfec0cc55fb26",
+    "from": "0xd52881f2DD69bc8b5Bf9D7BdE7f792526FF8F590",
+    "nonce": 1,
+    "block": 12392576,
+    "gas": 31087,
+    "status": 1
+  },
+  {
+    "step": "Виведення стейку",
+    "hash": "0xbce1887c2f3e0caa244edc1944af0c614d7c340bb07a4b2732042e02ba04378e",
+    "from": "0x7580Cee239990aDC5b8F8CCB03ffb8bbAE5db7Ed",
+    "nonce": 16,
+    "block": 12392597,
+    "gas": 44558,
+    "status": 1
+  }
+]

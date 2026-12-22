@@ -51,6 +51,16 @@ npm run verify:sepolia
 
 Перерваний запуск продовжується з місця зупинки: хеші транзакцій записано в `deployments/sepolia-journal.json`. Ключі оракула, арбітра, повідомника й валідаторів створюються автоматично у файлі `.demo-keys.json`, який не потрапляє до репозиторію.
 
+Розгорнуті контракти, код перевірено в Blockscout:
+
+| Контракт | Адреса |
+|---|---|
+| `ProposerSelector` | [0x1c097E123ee3F9173d7F532eA17B4460BAa8836c](https://eth-sepolia.blockscout.com/address/0x1c097E123ee3F9173d7F532eA17B4460BAa8836c?tab=contract) |
+| `StakeManager` | [0x1ddc8382b444278811c8eFdA670c613941362830](https://eth-sepolia.blockscout.com/address/0x1ddc8382b444278811c8eFdA670c613941362830?tab=contract) |
+| `SlashingCourt` | [0x2e7300fEDC19bF73837f054fC4dE441d14925f86](https://eth-sepolia.blockscout.com/address/0x2e7300fEDC19bF73837f054fC4dE441d14925f86?tab=contract) |
+
+Хеші всіх транзакцій сценарію є в `deployments/sepolia-journal.json`, файли раундів – у `deployments/sepolia-files`.
+
 ### Заміна оракула
 
 1. Оператор викликає `pause` у `ProposerSelector`.
