@@ -5,7 +5,6 @@ import { verifyContract } from '@nomicfoundation/hardhat-verify/verify'
 
 const MINUTE = 60_000
 const services = [
-  { provider: 'blockscout', limit: 2 * MINUTE, url: (address: string) => `https://eth-sepolia.blockscout.com/address/${address}?tab=contract` },
   { provider: 'etherscan', limit: 3 * MINUTE, url: (address: string) => `https://sepolia.etherscan.io/address/${address}#code` },
 ] as const
 

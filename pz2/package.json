@@ -16,7 +16,8 @@
     "node": "hardhat node",
     "deploy:local": "hardhat run scripts/deploy.ts --network localhost",
     "deploy:sepolia": "hardhat run scripts/deploy.ts --network sepolia",
-    "verify:sepolia": "hardhat run scripts/verify.ts --network sepolia",
+    "verify:sepolia": "node scripts/verify-blockscout.ts",
+    "verify:etherscan": "hardhat run scripts/verify.ts --network sepolia",
     "web": "node server/index.ts"
   },
   "devDependencies": {
