@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 965" width="900" height="965" font-family="Arial, sans-serif"><defs><marker id="open" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M1 1L11 6L1 11" fill="none" stroke="#4a5663" stroke-width="1.5"/></marker><marker id="full" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M1 1L11 6L1 11Z" fill="#4a5663" stroke="#4a5663" stroke-width="1.5"/></marker></defs><rect width="100%" height="100%" fill="#fff"/><rect x="170" y="12" width="560" height="940" rx="8" fill="#f4f6f8" stroke="#4a5663" stroke-width="1.4"/>
+<text x="450" y="36" font-size="16" text-anchor="middle" fill="#1c2530" font-weight="600">Система репутації валідаторів</text>
+<path d="M98 194L195 72" fill="none" stroke="#4a5663" stroke-width="1.5"/>
+<path d="M98 194L195 142" fill="none" stroke="#4a5663" stroke-width="1.5"/>
+<path d="M98 194L195 212" fill="none" stroke="#4a5663" stroke-width="1.5"/>
+<path d="M98 194L195 282" fill="none" stroke="#4a5663" stroke-width="1.5"/>
+<path d="M98 194L195 352" fill="none" stroke="#4a5663" stroke-width="1.5"/>
+<g stroke="#1c2530" stroke-width="1.8" fill="none"><circle cx="75" cy="170" r="10" fill="#fff"/><path d="M75 180V206M59 189H91M75 206L62 226M75 206L88 226"/></g>
+<text x="75" y="244" font-size="14.5" text-anchor="middle" fill="#1c2530" font-weight="600">Власник</text>
+<text x="75" y="261" font-size="14.5" text-anchor="middle" fill="#1c2530" font-weight="600">валідатора</text>
+<path d="M98 534L195 450" fill="none" stroke="#4a5663" stroke-width="1.5"/>
+<path d="M98 534L195 520" fill="none" stroke="#4a5663" stroke-width="1.5"/>
+<path d="M98 534L195 590" fill="none" stroke="#4a5663" stroke-width="1.5"/>
+<path d="M98 534L195 660" fill="none" stroke="#4a5663" stroke-width="1.5"/>
+<g stroke="#1c2530" stroke-width="1.8" fill="none"><circle cx="75" cy="510" r="10" fill="#fff"/><path d="M75 520V546M59 529H91M75 546L62 566M75 546L88 566"/></g>
+<text x="75" y="584" font-size="14.5" text-anchor="middle" fill="#1c2530" font-weight="600">Спостерігач</text>
+<path d="M98 824L195 770" fill="none" stroke="#4a5663" stroke-width="1.5"/>
+<path d="M98 824L195 840" fill="none" stroke="#4a5663" stroke-width="1.5"/>
+<path d="M98 824L195 910" fill="none" stroke="#4a5663" stroke-width="1.5"/>
+<g stroke="#1c2530" stroke-width="1.8" fill="none"><circle cx="75" cy="800" r="10" fill="#fff"/><path d="M75 810V836M59 819H91M75 836L62 856M75 836L88 856"/></g>
+<text x="75" y="874" font-size="14.5" text-anchor="middle" fill="#1c2530" font-weight="600">Аудитор</text>
+<path d="M802 149L705 110" fill="none" stroke="#4a5663" stroke-width="1.5"/>
+<path d="M802 149L705 185" fill="none" stroke="#4a5663" stroke-width="1.5"/>
+<g stroke="#1c2530" stroke-width="1.8" fill="none"><circle cx="826" cy="125" r="10" fill="#fff"/><path d="M826 135V161M810 144H842M826 161L813 181M826 161L839 181"/></g>
+<text x="826" y="199" font-size="14.5" text-anchor="middle" fill="#1c2530" font-weight="600">Оракул</text>
+<text x="826" y="216" font-size="14.5" text-anchor="middle" fill="#1c2530" font-weight="600">(сервіс)</text>
+<path d="M802 534L705 540" fill="none" stroke="#4a5663" stroke-width="1.5"/>
+<g stroke="#1c2530" stroke-width="1.8" fill="none"><circle cx="826" cy="510" r="10" fill="#fff"/><path d="M826 520V546M810 529H842M826 546L813 566M826 546L839 566"/></g>
+<text x="826" y="584" font-size="14.5" text-anchor="middle" fill="#1c2530" font-weight="600">Арбітр</text>
+<path d="M802 764L705 690" fill="none" stroke="#4a5663" stroke-width="1.5"/>
+<path d="M802 764L705 770" fill="none" stroke="#4a5663" stroke-width="1.5"/>
+<path d="M802 764L705 850" fill="none" stroke="#4a5663" stroke-width="1.5"/>
+<g stroke="#1c2530" stroke-width="1.8" fill="none"><circle cx="826" cy="740" r="10" fill="#fff"/><path d="M826 750V776M810 759H842M826 776L813 796M826 776L839 796"/></g>
+<text x="826" y="814" font-size="14.5" text-anchor="middle" fill="#1c2530" font-weight="600">Адміністратор</text>
+<ellipse cx="295" cy="72" rx="100" ry="29" fill="#fff" stroke="#4a5663" stroke-width="1.4"/>
+<text x="295" y="68.85000000000001" font-size="14" text-anchor="middle" fill="#1c2530">Зареєструвати</text>
+<text x="295" y="84.95" font-size="14" text-anchor="middle" fill="#1c2530">валідатора</text>
+<ellipse cx="295" cy="142" rx="100" ry="29" fill="#fff" stroke="#4a5663" stroke-width="1.4"/>
+<text x="295" y="146.9" font-size="14" text-anchor="middle" fill="#1c2530">Збільшити стейк</text>
+<ellipse cx="295" cy="212" rx="100" ry="29" fill="#fff" stroke="#4a5663" stroke-width="1.4"/>
+<text x="295" y="208.85" font-size="14" text-anchor="middle" fill="#1c2530">Вийти й забрати</text>
+<text x="295" y="224.95000000000002" font-size="14" text-anchor="middle" fill="#1c2530">стейк</text>
+<ellipse cx="295" cy="282" rx="100" ry="29" fill="#fff" stroke="#4a5663" stroke-width="1.4"/>
+<text x="295" y="278.84999999999997" font-size="14" text-anchor="middle" fill="#1c2530">Переглянути причину</text>
+<text x="295" y="294.95" font-size="14" text-anchor="middle" fill="#1c2530">зміни репутації</text>
+<ellipse cx="295" cy="352" rx="100" ry="29" fill="#fff" stroke="#4a5663" stroke-width="1.4"/>
+<text x="295" y="356.9" font-size="14" text-anchor="middle" fill="#1c2530">Подати апеляцію</text>
+<ellipse cx="295" cy="450" rx="100" ry="29" fill="#fff" stroke="#4a5663" stroke-width="1.4"/>
+<text x="295" y="446.84999999999997" font-size="14" text-anchor="middle" fill="#1c2530">Повідомити про</text>
+<text x="295" y="462.95" font-size="14" text-anchor="middle" fill="#1c2530">подвійний підпис</text>
+<ellipse cx="295" cy="520" rx="100" ry="29" fill="#fff" stroke="#4a5663" stroke-width="1.4"/>
+<text x="295" y="516.85" font-size="14" text-anchor="middle" fill="#1c2530">Завершити справу</text>
+<text x="295" y="532.9499999999999" font-size="14" text-anchor="middle" fill="#1c2530">після строку</text>
+<ellipse cx="295" cy="590" rx="100" ry="29" fill="#fff" stroke="#4a5663" stroke-width="1.4"/>
+<text x="295" y="586.85" font-size="14" text-anchor="middle" fill="#1c2530">Почати епоху,</text>
+<text x="295" y="602.9499999999999" font-size="14" text-anchor="middle" fill="#1c2530">вибрати автора блоку</text>
+<ellipse cx="295" cy="660" rx="100" ry="29" fill="#fff" stroke="#4a5663" stroke-width="1.4"/>
+<text x="295" y="656.85" font-size="14" text-anchor="middle" fill="#1c2530">Переглянути стан</text>
+<text x="295" y="672.9499999999999" font-size="14" text-anchor="middle" fill="#1c2530">мережі та ваги</text>
+<ellipse cx="295" cy="770" rx="100" ry="29" fill="#fff" stroke="#4a5663" stroke-width="1.4"/>
+<text x="295" y="766.85" font-size="14" text-anchor="middle" fill="#1c2530">Перевірити хеш</text>
+<text x="295" y="782.9499999999999" font-size="14" text-anchor="middle" fill="#1c2530">вхідних даних</text>
+<ellipse cx="295" cy="840" rx="100" ry="29" fill="#fff" stroke="#4a5663" stroke-width="1.4"/>
+<text x="295" y="836.85" font-size="14" text-anchor="middle" fill="#1c2530">Відтворити рішення</text>
+<text x="295" y="852.9499999999999" font-size="14" text-anchor="middle" fill="#1c2530">моделі</text>
+<ellipse cx="295" cy="910" rx="100" ry="29" fill="#fff" stroke="#4a5663" stroke-width="1.4"/>
+<text x="295" y="906.85" font-size="14" text-anchor="middle" fill="#1c2530">Вивантажити</text>
+<text x="295" y="922.9499999999999" font-size="14" text-anchor="middle" fill="#1c2530">журнал аудиту</text>
+<ellipse cx="605" cy="110" rx="100" ry="29" fill="#fff" stroke="#4a5663" stroke-width="1.4"/>
+<text x="605" y="106.85000000000001" font-size="14" text-anchor="middle" fill="#1c2530">Передати раунд</text>
+<text x="605" y="122.95" font-size="14" text-anchor="middle" fill="#1c2530">рішень моделі</text>
+<ellipse cx="605" cy="185" rx="100" ry="29" fill="#fff" stroke="#4a5663" stroke-width="1.4"/>
+<text x="605" y="189.9" font-size="14" text-anchor="middle" fill="#1c2530">Зібрати телеметрію</text>
+<ellipse cx="605" cy="260" rx="100" ry="29" fill="#e3eefb" stroke="#4a5663" stroke-width="1.4"/>
+<text x="605" y="256.84999999999997" font-size="14" text-anchor="middle" fill="#1c2530">Обмежити крок</text>
+<text x="605" y="272.95" font-size="14" text-anchor="middle" fill="#1c2530">зміни репутації</text>
+<ellipse cx="605" cy="450" rx="100" ry="29" fill="#e3eefb" stroke="#4a5663" stroke-width="1.4"/>
+<text x="605" y="446.84999999999997" font-size="14" text-anchor="middle" fill="#1c2530">Перевірити два</text>
+<text x="605" y="462.95" font-size="14" text-anchor="middle" fill="#1c2530">підписи</text>
+<ellipse cx="605" cy="540" rx="100" ry="29" fill="#fff" stroke="#4a5663" stroke-width="1.4"/>
+<text x="605" y="544.9" font-size="14" text-anchor="middle" fill="#1c2530">Розглянути апеляцію</text>
+<ellipse cx="605" cy="690" rx="100" ry="29" fill="#fff" stroke="#4a5663" stroke-width="1.4"/>
+<text x="605" y="686.85" font-size="14" text-anchor="middle" fill="#1c2530">Зареєструвати або</text>
+<text x="605" y="702.9499999999999" font-size="14" text-anchor="middle" fill="#1c2530">відкликати модель</text>
+<ellipse cx="605" cy="770" rx="100" ry="29" fill="#fff" stroke="#4a5663" stroke-width="1.4"/>
+<text x="605" y="774.9" font-size="14" text-anchor="middle" fill="#1c2530">Замінити оракул</text>
+<ellipse cx="605" cy="850" rx="100" ry="29" fill="#fff" stroke="#4a5663" stroke-width="1.4"/>
+<text x="605" y="846.85" font-size="14" text-anchor="middle" fill="#1c2530">Поставити систему</text>
+<text x="605" y="862.9499999999999" font-size="14" text-anchor="middle" fill="#1c2530">на паузу</text>
+<path d="M395 450L505 450" fill="none" stroke="#4a5663" stroke-width="1.5" stroke-dasharray="6 4" marker-end="url(#open)"/>
+<path d="M605 139L605 156" fill="none" stroke="#4a5663" stroke-width="1.5" stroke-dasharray="6 4" marker-end="url(#open)"/>
+<text x="618" y="152" font-size="12.5" text-anchor="start" fill="#1c2530">«include»</text>
+<path d="M690 125L716 150L716 225L690 246" fill="none" stroke="#4a5663" stroke-width="1.5" stroke-dasharray="6 4" marker-end="url(#open)"/>
+<path d="M505 535L450 535L450 352L395 352" fill="none" stroke="#4a5663" stroke-width="1.5" stroke-dasharray="6 4" marker-end="url(#open)"/>
+<rect x="414" y="433" width="72" height="16" fill="#fff"/>
+<text x="450.0" y="444.0" font-size="13.5" text-anchor="middle" fill="#1c2530">«include»</text>
+<rect x="648" y="215" width="67" height="14" fill="#fff"/>
+<text x="712" y="226" font-size="12.5" text-anchor="end" fill="#1c2530">«include»</text>
+<rect x="418" y="389" width="64" height="16" fill="#fff"/>
+<text x="450" y="400.0" font-size="13.5" text-anchor="middle" fill="#1c2530">«extend»</text></svg>

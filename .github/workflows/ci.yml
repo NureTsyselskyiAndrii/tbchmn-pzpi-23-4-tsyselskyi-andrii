@@ -30,3 +30,18 @@ jobs:
           solc-select install 0.8.28
           solc-select use 0.8.28
       - run: npm run slither
+  labs:
+    runs-on: ubuntu-latest
+    defaults: { run: { working-directory: labs } }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.14' }
+      - run: pip install -r requirements.txt
+      - run: python -m unittest
+      - run: python -m simulator --epochs 1000 --out /tmp/data
+      - run: |
+          pip install solc-select==1.2.0
+          solc-select install 0.8.28
+          solc-select use 0.8.28
+      - run: solc --abi contracts/interfaces/*.sol > /dev/null

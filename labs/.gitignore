@@ -1,0 +1,12 @@
+.env
+node_modules/
+artifacts/
+cache/
+coverage/
+__pycache__/
+.venv/
+.ipynb_checkpoints/
+*.sqlite
+*.joblib
+data/log.csv.gz
+data/hidden.csv.gz

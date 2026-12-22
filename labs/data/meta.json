@@ -1,0 +1,54 @@
+{
+  "config": {
+    "validators": 100,
+    "operators": 40,
+    "epochs": 5000,
+    "slots": 32,
+    "shares": [
+      0.55,
+      0.2,
+      0.15,
+      0.1
+    ],
+    "release_every": 400,
+    "incidents": 6,
+    "operator_outage": 0.00015,
+    "telemetry_loss": 0.03,
+    "seed": 35
+  },
+  "features": [
+    "miss_10",
+    "miss_50",
+    "miss_200",
+    "miss_trend",
+    "longest_miss_50",
+    "since_miss",
+    "block_miss_200",
+    "double_signs_200",
+    "since_double_sign",
+    "delay_mean_50",
+    "delay_std_50",
+    "delay_trend",
+    "peers_mean_50",
+    "peers_trend",
+    "client_lag",
+    "stake",
+    "operator_miss_50"
+  ],
+  "target": {
+    "horizon": 20,
+    "step": 20,
+    "warmup": 200,
+    "fail_misses": 5
+  },
+  "rows": {
+    "log": 500000,
+    "dataset": 24000
+  },
+  "failure_share": 0.07342,
+  "sha256": {
+    "log.csv.gz": "8a5d17e07bc9b6b7d46e98f60d6b6d5cf5799b19c07ad41ef871109d486b8635",
+    "dataset.csv.gz": "47563f6f3ed2ac6aa7737254ce9b7d59dba9ca3f5298af533f325892904c78b0",
+    "validators.csv": "84544bc213164786fcdf8bfa53dcbd5bbae3344756acd9df5b4e9570e0fa1eb0"
+  }
+}

@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Arial, sans-serif"><defs><marker id="open" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M1 1L11 6L1 11" fill="none" stroke="#4a5663" stroke-width="1.5"/></marker><marker id="full" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M1 1L11 6L1 11Z" fill="#4a5663" stroke="#4a5663" stroke-width="1.5"/></marker></defs><rect width="100%" height="100%" fill="#fff"/><circle cx="90" cy="102" r="11" fill="#1c2530"/>
+<path d="M101 102L350 102" fill="none" stroke="#4a5663" stroke-width="1.5" marker-end="url(#open)"/>
+<path d="M520 102L640 102" fill="none" stroke="#4a5663" stroke-width="1.5" marker-end="url(#open)"/>
+<path d="M400 134L400 270" fill="none" stroke="#4a5663" stroke-width="1.5" marker-end="url(#open)"/>
+<path d="M465 270L465 134" fill="none" stroke="#4a5663" stroke-width="1.5" marker-end="url(#open)"/>
+<path d="M665 134L665 285L520 285" fill="none" stroke="#4a5663" stroke-width="1.5" marker-end="url(#open)"/>
+<path d="M520 318L715 318L715 134" fill="none" stroke="#4a5663" stroke-width="1.5" marker-end="url(#open)"/>
+<path d="M350 302L145 302L145 400" fill="none" stroke="#4a5663" stroke-width="1.5" marker-end="url(#open)"/>
+<path d="M780 134L780 400" fill="none" stroke="#4a5663" stroke-width="1.5" marker-end="url(#open)"/>
+<path d="M230 432L640 432" fill="none" stroke="#4a5663" stroke-width="1.5" marker-end="url(#open)"/>
+<path d="M410 70L410 40L460 40L460 70" fill="none" stroke="#4a5663" stroke-width="1.5" marker-end="url(#open)"/>
+<text x="470" y="46" font-size="13.5" text-anchor="start" fill="#1c2530">addStake(id)</text>
+<path d="M725 464L725 484" fill="none" stroke="#4a5663" stroke-width="1.5" marker-end="url(#open)"/>
+<circle cx="725" cy="498" r="11" fill="#fff" stroke="#1c2530" stroke-width="1.6"/><circle cx="725" cy="498" r="6" fill="#1c2530"/>
+<rect x="350" y="70" width="170" height="64" rx="14" fill="#e2f4ec" stroke="#4a5663" stroke-width="1.4"/>
+<text x="435.0" y="97.875" font-size="15" text-anchor="middle" fill="#1c2530" font-weight="600">Active</text>
+<text x="435.0" y="116.625" font-size="13.5" text-anchor="middle" fill="#1c2530">участь у виборі</text>
+<rect x="640" y="70" width="170" height="64" rx="14" fill="#e3eefb" stroke="#4a5663" stroke-width="1.4"/>
+<text x="725.0" y="97.875" font-size="15" text-anchor="middle" fill="#1c2530" font-weight="600">Exiting</text>
+<text x="725.0" y="116.625" font-size="13.5" text-anchor="middle" fill="#1c2530">очікує виведення</text>
+<rect x="350" y="270" width="170" height="64" rx="14" fill="#fdebdd" stroke="#4a5663" stroke-width="1.4"/>
+<text x="435.0" y="297.875" font-size="15" text-anchor="middle" fill="#1c2530" font-weight="600">Frozen</text>
+<text x="435.0" y="316.625" font-size="13.5" text-anchor="middle" fill="#1c2530">йде справа</text>
+<rect x="60" y="400" width="170" height="64" rx="14" fill="#fbe3e1" stroke="#4a5663" stroke-width="1.4"/>
+<text x="145.0" y="427.875" font-size="15" text-anchor="middle" fill="#1c2530" font-weight="600">Slashed</text>
+<text x="145.0" y="446.625" font-size="13.5" text-anchor="middle" fill="#1c2530">виключений назавжди</text>
+<rect x="640" y="400" width="170" height="64" rx="14" fill="#f4f6f8" stroke="#4a5663" stroke-width="1.4"/>
+<text x="725.0" y="427.875" font-size="15" text-anchor="middle" fill="#1c2530" font-weight="600">Withdrawn</text>
+<text x="725.0" y="446.625" font-size="13.5" text-anchor="middle" fill="#1c2530">стейк повернено</text>
+<rect x="164" y="85" width="123" height="16" fill="#fff"/>
+<text x="225.5" y="96.0" font-size="13.5" text-anchor="middle" fill="#1c2530">register(signer)</text>
+<rect x="522" y="85" width="115" height="16" fill="#fff"/>
+<text x="580.0" y="96.0" font-size="13.5" text-anchor="middle" fill="#1c2530">requestExit(id)</text>
+<rect x="316" y="194" width="79" height="16" fill="#fff"/>
+<text x="392" y="205.0" font-size="13.5" text-anchor="end" fill="#1c2530">freeze(id)</text>
+<rect x="470" y="184" width="93" height="16" fill="#fff"/>
+<text x="473" y="195.0" font-size="13.5" text-anchor="start" fill="#1c2530">unfreeze(id)</text>
+<rect x="470" y="200" width="108" height="16" fill="#fff"/>
+<text x="473" y="211.2" font-size="13.5" text-anchor="start" fill="#1c2530">виходу не було</text>
+<rect x="553" y="268" width="79" height="16" fill="#fff"/>
+<text x="592" y="279.0" font-size="13.5" text-anchor="middle" fill="#1c2530">freeze(id)</text>
+<rect x="519" y="325" width="232" height="16" fill="#fff"/>
+<text x="635" y="336.0" font-size="13.5" text-anchor="middle" fill="#1c2530">unfreeze(id), якщо вихід почато</text>
+<rect x="89" y="285" width="232" height="16" fill="#fff"/>
+<text x="205" y="296.0" font-size="13.5" text-anchor="middle" fill="#1c2530">slash(id, penaltyBps, reporter)</text>
+<rect x="785" y="239" width="93" height="16" fill="#fff"/>
+<text x="788" y="250.0" font-size="13.5" text-anchor="start" fill="#1c2530">withdraw(id)</text>
+<rect x="785" y="255" width="108" height="16" fill="#fff"/>
+<text x="788" y="266.2" font-size="13.5" text-anchor="start" fill="#1c2530">після затримки</text>
+<rect x="253" y="415" width="363" height="16" fill="#fff"/>
+<text x="435.0" y="426.0" font-size="13.5" text-anchor="middle" fill="#1c2530">withdraw(id) після затримки, повертається залишок</text></svg>

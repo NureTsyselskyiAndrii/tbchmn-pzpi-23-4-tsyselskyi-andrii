@@ -1,0 +1,47 @@
+{
+  "operations": {
+    "register": {
+      "gas": 162400,
+      "usd": 0.49
+    },
+    "requestExit": {
+      "gas": 85200,
+      "usd": 0.26
+    },
+    "withdraw": {
+      "gas": 45900,
+      "usd": 0.14
+    },
+    "startEpoch": {
+      "gas": 51600,
+      "usd": 0.15
+    },
+    "selectProposer": {
+      "gas": 64000,
+      "usd": 0.19
+    },
+    "submitReputations": {
+      "gas": 2334300,
+      "usd": 7.0
+    },
+    "reportDoubleSign": {
+      "gas": 215300,
+      "usd": 0.65
+    },
+    "appeal": {
+      "gas": 102600,
+      "usd": 0.31
+    },
+    "finalize": {
+      "gas": 69300,
+      "usd": 0.21
+    }
+  },
+  "rounds_month": 337.5,
+  "oracle_month_gas": 787834012,
+  "oracle_month_usd": 2364,
+  "log_onchain_gas": 11050000000,
+  "log_onchain_usd": 33150,
+  "rounds_onchain_gas": 15912000,
+  "rounds_onchain_usd": 47.74
+}

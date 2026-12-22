@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 717" width="900" height="717" font-family="Arial, sans-serif"><defs><marker id="open" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M1 1L11 6L1 11" fill="none" stroke="#4a5663" stroke-width="1.5"/></marker><marker id="full" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M1 1L11 6L1 11Z" fill="#4a5663" stroke="#4a5663" stroke-width="1.5"/></marker></defs><rect width="100%" height="100%" fill="#fff"/><rect x="12" y="341" width="876" height="302" fill="#fafbfc" stroke="#4a5663" stroke-width="1.2"/>
+<path d="M70.0 54V711" stroke="#8a95a1" stroke-width="1.2" stroke-dasharray="5 5"/><path d="M222.0 54V711" stroke="#8a95a1" stroke-width="1.2" stroke-dasharray="5 5"/><path d="M374.0 54V711" stroke="#8a95a1" stroke-width="1.2" stroke-dasharray="5 5"/><path d="M526.0 54V711" stroke="#8a95a1" stroke-width="1.2" stroke-dasharray="5 5"/><path d="M678.0 54V711" stroke="#8a95a1" stroke-width="1.2" stroke-dasharray="5 5"/><path d="M830.0 54V711" stroke="#8a95a1" stroke-width="1.2" stroke-dasharray="5 5"/>
+<path d="M70.0 78L526.0 78" fill="none" stroke="#4a5663" stroke-width="1.5" marker-end="url(#full)"/>
+<path d="M526.0 112L678.0 112" fill="none" stroke="#4a5663" stroke-width="1.5" marker-end="url(#full)"/>
+<path d="M678.0 146L526.0 146" fill="none" stroke="#4a5663" stroke-width="1.5" stroke-dasharray="6 4" marker-end="url(#open)"/>
+<path d="M526.0 180L830.0 180" fill="none" stroke="#4a5663" stroke-width="1.5" marker-end="url(#full)"/>
+<path d="M526.0 214L560.0 214L560.0 231L526.0 231" fill="none" stroke="#4a5663" stroke-width="1.5" marker-end="url(#open)"/>
+<path d="M526.0 255L678.0 255" fill="none" stroke="#4a5663" stroke-width="1.5" marker-end="url(#full)"/>
+<path d="M678.0 289L830.0 289" fill="none" stroke="#4a5663" stroke-width="1.5" marker-end="url(#full)"/>
+<path d="M526.0 323L70.0 323" fill="none" stroke="#4a5663" stroke-width="1.5" stroke-dasharray="6 4" marker-end="url(#open)"/>
+<path d="M222.0 387L526.0 387" fill="none" stroke="#4a5663" stroke-width="1.5" marker-end="url(#full)"/>
+<path d="M374.0 436L526.0 436" fill="none" stroke="#4a5663" stroke-width="1.5" marker-end="url(#full)"/>
+<rect x="30" y="452" width="840" height="24" rx="2" fill="#fff7dc" stroke="#c9b458" stroke-width="1.4"/>
+<text x="450.0" y="469" font-size="13.3" text-anchor="middle" fill="#1c2530">Штраф 0: unfreeze(id) і syncStake(id, стейк), справу закрито. Інакше slash(id, penaltyBps, reporter)</text>
+<path d="M12 490L888 490" fill="none" stroke="#4a5663" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M70.0 538L526.0 538" fill="none" stroke="#4a5663" stroke-width="1.5" marker-end="url(#full)"/>
+<path d="M526.0 587L678.0 587" fill="none" stroke="#4a5663" stroke-width="1.5" marker-end="url(#full)"/>
+<path d="M678.0 621L70.0 621" fill="none" stroke="#4a5663" stroke-width="1.5" stroke-dasharray="6 4" marker-end="url(#open)"/>
+<rect x="12" y="341" width="44" height="21" rx="0" fill="#f4f6f8" stroke="#4a5663" stroke-width="1.4"/>
+<text x="34" y="356" font-size="13.3" text-anchor="middle" fill="#1c2530" font-weight="600">alt</text>
+<path d="M222.0 677L678.0 677" fill="none" stroke="#4a5663" stroke-width="1.5" marker-end="url(#full)"/>
+<rect x="4.0" y="10" width="132" height="44" rx="4" fill="#e3eefb" stroke="#4a5663" stroke-width="1.4"/>
+<text x="70.0" y="36.725" font-size="13.5" text-anchor="middle" fill="#1c2530" font-weight="600">Спостерігач</text>
+<rect x="156.0" y="10" width="132" height="44" rx="4" fill="#e3eefb" stroke="#4a5663" stroke-width="1.4"/>
+<text x="222.0" y="36.725" font-size="13.5" text-anchor="middle" fill="#1c2530" font-weight="600">Власник</text>
+<rect x="308.0" y="10" width="132" height="44" rx="4" fill="#e3eefb" stroke="#4a5663" stroke-width="1.4"/>
+<text x="374.0" y="36.725" font-size="13.5" text-anchor="middle" fill="#1c2530" font-weight="600">Арбітр</text>
+<rect x="460.0" y="10" width="132" height="44" rx="4" fill="#e3eefb" stroke="#4a5663" stroke-width="1.4"/>
+<text x="526.0" y="28.2875" font-size="13.5" text-anchor="middle" fill="#1c2530" font-weight="600">Slashing-</text>
+<text x="526.0" y="45.1625" font-size="12.0" text-anchor="middle" fill="#1c2530">Court</text>
+<rect x="612.0" y="10" width="132" height="44" rx="4" fill="#e3eefb" stroke="#4a5663" stroke-width="1.4"/>
+<text x="678.0" y="28.2875" font-size="13.5" text-anchor="middle" fill="#1c2530" font-weight="600">Stake-</text>
+<text x="678.0" y="45.1625" font-size="12.0" text-anchor="middle" fill="#1c2530">Manager</text>
+<rect x="764.0" y="10" width="132" height="44" rx="4" fill="#e3eefb" stroke="#4a5663" stroke-width="1.4"/>
+<text x="830.0" y="28.2875" font-size="13.5" text-anchor="middle" fill="#1c2530" font-weight="600">Proposer-</text>
+<text x="830.0" y="45.1625" font-size="12.0" text-anchor="middle" fill="#1c2530">Selector</text>
+<rect x="18" y="61" width="559" height="15" fill="#fff"/>
+<text x="298.0" y="72" font-size="13.3" text-anchor="middle" fill="#1c2530">reportDoubleSign(validatorId, first, firstSignature, second, secondSignature)</text>
+<rect x="545" y="95" width="114" height="15" fill="#fff"/>
+<text x="602.0" y="106" font-size="13.3" text-anchor="middle" fill="#1c2530">validatorOf(id)</text>
+<rect x="549" y="129" width="107" height="15" fill="#fff"/>
+<text x="602.0" y="140" font-size="13.3" text-anchor="middle" fill="#1c2530">signer, status</text>
+<rect x="625" y="163" width="107" height="15" fill="#fff"/>
+<text x="678.0" y="174" font-size="13.3" text-anchor="middle" fill="#1c2530">currentEpoch()</text>
+<rect x="565" y="216" width="315" height="15" fill="#fff"/>
+<text x="568.0" y="227" font-size="13.3" text-anchor="start" fill="#1c2530">той самий слот, різні блоки, обидва підписи</text>
+<rect x="563" y="238" width="78" height="15" fill="#fff"/>
+<text x="602.0" y="249" font-size="13.3" text-anchor="middle" fill="#1c2530">freeze(id)</text>
+<rect x="694" y="272" width="121" height="15" fill="#fff"/>
+<text x="754.0" y="283" font-size="13.3" text-anchor="middle" fill="#1c2530">syncStake(id, 0)</text>
+<rect x="230" y="306" width="135" height="15" fill="#fff"/>
+<text x="298.0" y="317" font-size="13.3" text-anchor="middle" fill="#1c2530">CaseOpened(caseId)</text>
+<rect x="281" y="370" width="186" height="15" fill="#fff"/>
+<text x="374.0" y="381" font-size="13.3" text-anchor="middle" fill="#1c2530">appeal(caseId, appealCid)</text>
+<rect x="400" y="404" width="99" height="15" fill="#fff"/>
+<text x="450.0" y="415" font-size="13.3" text-anchor="middle" fill="#1c2530">resolveAppeal</text>
+<rect x="375" y="419" width="150" height="15" fill="#fff"/>
+<text x="450.0" y="430" font-size="13.3" text-anchor="middle" fill="#1c2530">(caseId, penaltyBps)</text>
+<rect x="21" y="497" width="286" height="15" fill="#fff"/>
+<text x="24" y="508" font-size="13.3" text-anchor="start" fill="#1c2530" font-weight="600">[апеляції немає або арбітр не відповів]</text>
+<rect x="238" y="521" width="121" height="15" fill="#fff"/>
+<text x="298.0" y="532" font-size="13.3" text-anchor="middle" fill="#1c2530">finalize(caseId)</text>
+<rect x="545" y="555" width="114" height="15" fill="#fff"/>
+<text x="602.0" y="566" font-size="13.3" text-anchor="middle" fill="#1c2530">slash(id, 2000,</text>
+<rect x="567" y="570" width="71" height="15" fill="#fff"/>
+<text x="602.0" y="581" font-size="13.3" text-anchor="middle" fill="#1c2530">reporter)</text>
+<rect x="235" y="604" width="279" height="15" fill="#fff"/>
+<text x="374.0" y="615" font-size="13.3" text-anchor="middle" fill="#1c2530">5 % штрафу повідомнику, решта в резерв</text>
+<rect x="63" y="346" width="236" height="15" fill="#fff"/>
+<text x="66" y="357" font-size="13.3" text-anchor="start" fill="#1c2530" font-weight="600">[власник подав апеляцію у строк]</text>
+<rect x="328" y="660" width="243" height="15" fill="#fff"/>
+<text x="450.0" y="671" font-size="13.3" text-anchor="middle" fill="#1c2530">withdraw(id) після withdrawableAt</text></svg>
