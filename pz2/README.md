@@ -52,7 +52,6 @@ npm run slither
 ```
 npx hardhat keystore set SEPOLIA_RPC_URL
 npx hardhat keystore set SEPOLIA_PRIVATE_KEY
-npx hardhat keystore set ETHERSCAN_API_KEY
 ```
 
 3. Розгорніть і верифікуйте контракти:
@@ -62,6 +61,10 @@ npm run deploy:sepolia
 npm run verify:sepolia
 ```
 
+`verify:sepolia` публікує код у Blockscout і не потребує ключа. Для Etherscan є `npm run verify:etherscan`, йому потрібен `ETHERSCAN_API_KEY`.
+
 4. Запустіть застосунок зі змінною `DEPLOYMENT=sepolia`.
+
+Адреси чинного розгортання збережено в `deployments/sepolia.json`, транзакції пройденого сценарію в `deployments/sepolia-scenario.json`.
 
 Адреси ролей і комісію задають змінні середовища `TREASURY`, `ARBITER`, `PAUSER`, `FEE_BPS`. Без них у Sepolia усі ролі отримує акаунт, який розгортає контракти. Повний список змінних наведено у `.env.example`. Файл `.env` не читається автоматично: `node --env-file=.env node_modules/hardhat/dist/src/cli.js run scripts/deploy.ts --network sepolia`.
