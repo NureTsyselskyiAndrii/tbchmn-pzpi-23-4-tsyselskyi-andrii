@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Minichain: оглядач блоків</title>
+<style>
+:root { color-scheme: light dark; --bg: light-dark(#f5f7fa, #11161d); --card: light-dark(#fff, #1a212b); --line: light-dark(#d9e0e8, #2d3743); --muted: light-dark(#5b6876, #9aa7b5); --accent: light-dark(#0b63b6, #6cb2f7); --bad: light-dark(#b3261e, #ff8f87); --good: light-dark(#1c7a3e, #6fd193); }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); font: 15px/1.45 system-ui, sans-serif; }
+main { max-width: 1240px; margin: auto; padding: 20px; display: grid; gap: 16px; }
+h1 { font-size: 22px; margin: 0; } h2 { font-size: 16px; margin: 0 0 10px; }
+section { background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 14px 16px; overflow-x: auto; }
+.top { display: flex; gap: 12px; align-items: center; flex-wrap: wrap; }
+.nodes { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 12px; }
+.node { border-left: 6px solid var(--tip, var(--line)); }
+.node dl { display: grid; grid-template-columns: auto 1fr; gap: 2px 12px; margin: 0; } dt { color: var(--muted); } dd { margin: 0; }
+.columns { display: grid; grid-template-columns: 3fr 2fr; gap: 16px; align-items: start; } @media (max-width: 900px) { .columns { grid-template-columns: minmax(0, 1fr); } }
+table { border-collapse: collapse; width: 100%; } th { text-align: left; color: var(--muted); font-weight: 500; } th, td { padding: 5px 10px 5px 0; border-bottom: 1px solid var(--line); white-space: nowrap; }
+code { font: 13px ui-monospace, Consolas, monospace; }
+button, input { font: inherit; padding: 6px 12px; border: 1px solid var(--line); border-radius: 6px; background: var(--card); color: inherit; }
+button { cursor: pointer; } button.link { border: 0; padding: 0; background: none; color: var(--accent); }
+form { display: flex; gap: 8px; flex-wrap: wrap; } input { flex: 1; min-width: 200px; }
+.muted { color: var(--muted); } .good { color: var(--good); } .bad { color: var(--bad); }
+ul { margin: 0; padding: 0; list-style: none; }
+</style>
+</head>
+<body>
+<main>
+<div class="top"><h1>Minichain</h1><span id="summary" class="muted"></span><button id="verify">Перевірити ланцюг</button><output id="verdict"></output></div>
+<div id="nodes" class="nodes"></div>
+<div class="columns">
+<section><h2>Блоки</h2><table><thead><tr><th>№<th>Хеш<th>Попередній<th>Складність<th>Час блоку<th>Транзакцій</tr></thead><tbody id="blocks"></tbody></table></section>
+<div style="display:grid;gap:16px;min-width:0">
+<section id="details"><h2>Блок</h2><p class="muted">Виберіть блок у таблиці.</p></section>
+<section><h2>Черга</h2><table><thead><tr><th>Транзакція<th>Сума<th>Комісія<th>Nonce</tr></thead><tbody id="mempool"></tbody></table></section>
+<section><h2>Адреса</h2><form id="search"><input id="address" aria-label="Адреса" placeholder="40 шістнадцяткових символів" required pattern="[0-9a-f]{40}"><button>Показати</button></form><p id="account"></p></section>
+<section><h2>Події вузла</h2><ul id="events"></ul></section>
+</div>
+</div>
+</main>
+<script type="module">
+const $ = (id) => document.getElementById(id)
+const get = async (path) => { const r = await fetch(path); const data = await r.json(); if (!r.ok) throw new Error(data.error); return data }
+const el = (tag, text = '', className = '') => Object.assign(document.createElement(tag), { textContent: text, className })
+const row = (...cells) => { const tr = el('tr'); for (const c of cells) { const td = el('td'); td.append(c instanceof Element ? c : String(c)); tr.append(td) } return tr }
+const short = (hash) => el('code', hash.slice(0, 12))
+const button = (text, action) => { const b = el('button', text, 'link'); b.onclick = action; return b }
+const reward = '0'.repeat(40)
+let chain = []
+
+function showBlock(height) {
+  const { header, hash, transactions } = chain[height]
+  const table = el('table')
+  for (const [name, value] of [['Хеш', hash], ['Корінь Меркла', header.merkleRoot]]) table.append(row(name, short(value)))
+  table.append(row('Час', new Date(header.timestamp).toLocaleString('uk')), row('Nonce', header.nonce))
+  const list = el('table')
+  const head = el('tr')
+  for (const name of ['Від', 'Кому', 'Сума', 'Комісія']) head.append(el('th', name))
+  list.append(head, ...transactions.map((tx) => row(tx.from === reward ? 'винагорода' : short(tx.from), button(tx.to.slice(0, 12), () => showAccount(tx.to)), tx.amount, tx.fee)))
+  $('details').replaceChildren(el('h2', `Блок ${height}`), table, el('h2', ' '), list)
+}
+
+async function showAccount(address) {
+  $('address').value = address
+  try { const a = await get(`/accounts/${address}`); $('account').textContent = `Баланс ${a.balance}, наступний nonce ${a.nonce}` }
+  catch (error) { $('account').textContent = error.message }
+}
+
+async function refresh() {
+  const [network, blocks, mempool, events] = await Promise.all(['/network', '/chain', '/mempool', '/events'].map(get))
+  $('summary').textContent = `вузол ${network[0].name}, ${network[0].url}`
+  const tips = [...new Set(network.map((n) => n.tip).filter(Boolean))]
+  $('nodes').replaceChildren(...network.map((n) => {
+    const card = el('section', '', 'node')
+    if (n.error) { card.append(el('h2', n.url), el('span', n.error, 'bad')); return card }
+    card.style.setProperty('--tip', ['#2f80d0', '#d9822b', '#8957c5'][tips.indexOf(n.tip) % 3])
+    const dl = el('dl')
+    for (const [name, value] of [['Стан', el('span', n.online ? 'у мережі' : 'від\'єднано', n.online ? 'good' : 'bad')], ['Блок', n.height], ['Робота', n.work.toLocaleString('uk')], ['Вершина', short(n.tip)], ['Черга', n.mempool]]) {
+      const dd = el('dd'); dd.append(value instanceof Element ? value : String(value)); dl.append(el('dt', name), dd)
+    }
+    card.append(el('h2', `Вузол ${n.name}`), dl)
+    return card
+  }))
+  chain = blocks
+  $('blocks').replaceChildren(...blocks.slice(-25).reverse().map((b) => {
+    const h = b.header.height
+    const time = h > 1 ? `${((b.header.timestamp - blocks[h - 1].header.timestamp) / 1000).toFixed(1)} с` : '–'
+    return row(button(h, () => showBlock(h)), short(b.hash), h ? short(b.header.prevHash) : '–', b.header.difficulty.toLocaleString('uk'), time, b.transactions.length)
+  }))
+  $('mempool').replaceChildren(...(mempool.length ? mempool.map((tx) => row(short(tx.id), tx.amount, tx.fee, tx.nonce)) : [row('порожньо')]))
+  $('events').replaceChildren(...events.slice(-8).reverse().map((e) => el('li', `${new Date(e.time).toLocaleTimeString('uk')}  ${e.text}`)))
+}
+
+$('verify').onclick = async () => {
+  const v = await get('/verify')
+  $('verdict').textContent = v.ok ? `Ланцюг коректний, блоків ${v.blocks}` : `Блок ${v.height}: ${v.error}`
+  $('verdict').className = v.ok ? 'good' : 'bad'
+}
+$('search').onsubmit = (event) => { event.preventDefault(); showAccount($('address').value) }
+const tick = () => refresh().catch(() => { $('summary').textContent = 'вузол недоступний' })
+await tick()
+setInterval(tick, 2000)
+</script>
+</body>
+</html>

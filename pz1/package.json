@@ -1,0 +1,17 @@
+{
+  "name": "minichain",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=24" },
+  "scripts": {
+    "network": "node scripts/network.ts",
+    "node": "node src/main.ts",
+    "cli": "node src/cli.ts",
+    "test": "node --test --test-reporter=spec \"test/*.test.ts\"",
+    "attacks": "node scripts/attacks.ts",
+    "fork": "node scripts/fork.ts",
+    "experiment": "node scripts/experiment.ts",
+    "attack51": "node scripts/attack51.ts"
+  }
+}
