@@ -1,0 +1,72 @@
+{
+  "validators": 100,
+  "functions": {
+    "розгортання ProposerSelector": 2317815,
+    "розгортання StakeManager": 2121279,
+    "розгортання SlashingCourt": 1810705,
+    "register": 190728,
+    "addStake": 98172,
+    "registerModel": 117780,
+    "activateModel": 32819,
+    "revokeModel": 31186,
+    "submitReputations (100)": 1808947,
+    "startEpoch": 45791,
+    "selectProposer (перший)": 96364,
+    "selectProposer": 74446,
+    "replaceOracle": 58086,
+    "pause (оракул)": 47004,
+    "unpause (оракул)": 25127,
+    "pause (стейк)": 46981,
+    "unpause (стейк)": 25104,
+    "reportDoubleSign": 232525,
+    "appeal": 65532,
+    "resolveAppeal (штраф)": 102640,
+    "resolveAppeal (виправдано)": 152748,
+    "finalize": 63102,
+    "requestExit": 102481,
+    "withdraw": 41058,
+    "claim": 30558
+  },
+  "optimizations": {
+    "select": {
+      "10": [
+        66827,
+        74252
+      ],
+      "25": [
+        87185,
+        74333
+      ],
+      "50": [
+        116718,
+        74401
+      ],
+      "100": [
+        188750,
+        74473
+      ],
+      "200": [
+        321822,
+        74530
+      ]
+    },
+    "update": {
+      "10": [
+        381618,
+        346351
+      ],
+      "50": [
+        1222442,
+        1004765
+      ],
+      "100": [
+        2253224,
+        1808947
+      ]
+    },
+    "appeal": [
+      89774,
+      44094
+    ]
+  }
+}

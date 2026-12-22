@@ -76,7 +76,7 @@
 <text x="602.0" y="697" font-size="13.3" text-anchor="middle" fill="#1c2530">roundOf(round): чи вже записано</text>
 <rect x="63" y="485" width="344" height="15" fill="#fff"/>
 <text x="66" y="496" font-size="13.3" text-anchor="start" fill="#1c2530" font-weight="600">[модель чинна, раунд наступний, минуло 20 епох]</text>
-<rect x="325" y="776" width="250" height="15" fill="#fff"/>
-<text x="450.0" y="787" font-size="13.3" text-anchor="middle" fill="#1c2530">startEpoch(), selectProposer(slot)</text>
+<rect x="257" y="776" width="387" height="15" fill="#fff"/>
+<text x="450.0" y="787" font-size="13.3" text-anchor="middle" fill="#1c2530">startEpoch(), у наступних блоках selectProposer(slot)</text>
 <rect x="328" y="810" width="243" height="15" fill="#fff"/>
 <text x="450.0" y="821" font-size="13.3" text-anchor="middle" fill="#1c2530">ProposerSelected(epoch, slot, id)</text></svg>

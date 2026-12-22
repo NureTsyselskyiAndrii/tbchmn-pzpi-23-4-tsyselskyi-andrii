@@ -27,8 +27,8 @@
 <rect x="640" y="400" width="170" height="64" rx="14" fill="#f4f6f8" stroke="#4a5663" stroke-width="1.4"/>
 <text x="725.0" y="427.875" font-size="15" text-anchor="middle" fill="#1c2530" font-weight="600">Withdrawn</text>
 <text x="725.0" y="446.625" font-size="13.5" text-anchor="middle" fill="#1c2530">стейк повернено</text>
-<rect x="164" y="85" width="123" height="16" fill="#fff"/>
-<text x="225.5" y="96.0" font-size="13.5" text-anchor="middle" fill="#1c2530">register(signer)</text>
+<rect x="139" y="85" width="174" height="16" fill="#fff"/>
+<text x="225.5" y="96.0" font-size="13.5" text-anchor="middle" fill="#1c2530">register(signer, proof)</text>
 <rect x="522" y="85" width="115" height="16" fill="#fff"/>
 <text x="580.0" y="96.0" font-size="13.5" text-anchor="middle" fill="#1c2530">requestExit(id)</text>
 <rect x="316" y="194" width="79" height="16" fill="#fff"/>

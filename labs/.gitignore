@@ -10,3 +10,7 @@ __pycache__/
 *.joblib
 data/log.csv.gz
 data/hidden.csv.gz
+.demo-keys.json
+storage/
+deployments/localhost*
+types/

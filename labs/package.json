@@ -1,0 +1,36 @@
+{
+  "name": "validator-reputation",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=24" },
+  "scripts": {
+    "build": "hardhat build",
+    "test": "hardhat test mocha",
+    "test:fuzz": "hardhat test solidity",
+    "coverage": "hardhat test mocha --coverage",
+    "coverage:branches": "node scripts/branch-coverage.ts",
+    "gas": "hardhat run scripts/gas-report.ts",
+    "slither": "node scripts/slither.ts",
+    "node": "hardhat node",
+    "deploy:local": "hardhat run scripts/deploy.ts --network localhost",
+    "deploy:sepolia": "hardhat run scripts/deploy.ts --network sepolia",
+    "seed:local": "hardhat run scripts/seed.ts --network localhost",
+    "seed:sepolia": "hardhat run scripts/seed.ts --network sepolia",
+    "oracle:local": "hardhat run scripts/oracle-stub.ts --network localhost",
+    "oracle:sepolia": "hardhat run scripts/oracle-stub.ts --network sepolia",
+    "scenario:local": "hardhat run scripts/scenario.ts --network localhost",
+    "scenario:sepolia": "hardhat run scripts/scenario.ts --network sepolia",
+    "integrity:local": "hardhat run scripts/integrity.ts --network localhost",
+    "integrity:sepolia": "hardhat run scripts/integrity.ts --network sepolia",
+    "all:local": "hardhat run scripts/all.ts --network localhost",
+    "all:sepolia": "hardhat run scripts/all.ts --network sepolia",
+    "verify:sepolia": "node scripts/verify-blockscout.ts"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox-mocha-ethers": "4.0.0",
+    "@openzeppelin/contracts": "5.6.1",
+    "ethers": "6.18.0",
+    "hardhat": "3.25.0"
+  }
+}

@@ -40,8 +40,26 @@ jobs:
       - run: pip install -r requirements.txt
       - run: python -m unittest
       - run: python -m simulator --epochs 1000 --out /tmp/data
+  contracts:
+    runs-on: ubuntu-latest
+    defaults: { run: { working-directory: labs } }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 24, cache: npm, cache-dependency-path: labs/package-lock.json }
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: npm ci
+      - run: npm test
+      - run: npm run test:fuzz
+      - run: npm run coverage
+      - run: npm run coverage:branches
       - run: |
-          pip install solc-select==1.2.0
+          npx hardhat node > /dev/null &
+          timeout 60 bash -c 'until (echo > /dev/tcp/127.0.0.1/8545) 2>/dev/null; do sleep 1; done'
+          npm run all:local
+      - run: |
+          pip install slither-analyzer==0.11.6
           solc-select install 0.8.28
           solc-select use 0.8.28
-      - run: solc --abi contracts/interfaces/*.sol > /dev/null
+      - run: npm run slither

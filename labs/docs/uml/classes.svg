@@ -1,58 +1,62 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1291" width="900" height="1291" font-family="Arial, sans-serif"><defs><marker id="open" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M1 1L11 6L1 11" fill="none" stroke="#4a5663" stroke-width="1.5"/></marker><marker id="full" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M1 1L11 6L1 11Z" fill="#4a5663" stroke="#4a5663" stroke-width="1.5"/></marker></defs><rect width="100%" height="100%" fill="#fff"/><rect x="20" y="30" width="415" height="560" fill="#fff" stroke="#1c2530" stroke-width="1.6"/><rect x="20" y="30" width="415" height="48" fill="#e3eefb" stroke="#1c2530" stroke-width="1.6"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1408" width="900" height="1408" font-family="Arial, sans-serif"><defs><marker id="open" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M1 1L11 6L1 11" fill="none" stroke="#4a5663" stroke-width="1.5"/></marker><marker id="full" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M1 1L11 6L1 11Z" fill="#4a5663" stroke="#4a5663" stroke-width="1.5"/></marker></defs><rect width="100%" height="100%" fill="#fff"/><rect x="20" y="30" width="415" height="627" fill="#fff" stroke="#1c2530" stroke-width="1.6"/><rect x="20" y="30" width="415" height="48" fill="#e3eefb" stroke="#1c2530" stroke-width="1.6"/>
 <path d="M20 78L435 78" fill="none" stroke="#4a5663" stroke-width="1.5"/>
 <text x="28" y="93" font-size="12" text-anchor="start" fill="#5b6875" font-style="italic">змінні стану</text>
-<text x="28.0" y="110.0" font-size="12.6" text-anchor="start" fill="#1c2530">- validators: mapping(uint32 =&gt; Validator)</text>
-<text x="28.0" y="126.6" font-size="12.6" text-anchor="start" fill="#1c2530">- signerId: mapping(address =&gt; uint32)</text>
-<text x="28.0" y="143.2" font-size="12.6" text-anchor="start" fill="#1c2530">- exitAt: mapping(uint32 =&gt; uint64)</text>
-<text x="28.0" y="159.8" font-size="12.6" text-anchor="start" fill="#1c2530">- count: uint32</text>
-<text x="28.0" y="176.4" font-size="12.6" text-anchor="start" fill="#1c2530">- selector: IProposerSelector</text>
-<text x="28.0" y="193.0" font-size="12.6" text-anchor="start" fill="#1c2530">- treasury: address</text>
+<text x="28.0" y="110.0" font-size="12.6" text-anchor="start" fill="#1c2530">- _validators: mapping(uint32 =&gt; Validator)</text>
+<text x="28.0" y="126.6" font-size="12.6" text-anchor="start" fill="#1c2530">+ idOfSigner: mapping(address =&gt; uint32)</text>
+<text x="28.0" y="143.2" font-size="12.6" text-anchor="start" fill="#1c2530">+ credits: mapping(address =&gt; uint256)</text>
+<text x="28.0" y="159.8" font-size="12.6" text-anchor="start" fill="#1c2530">+ validatorCount: uint32</text>
+<text x="28.0" y="176.4" font-size="12.6" text-anchor="start" fill="#1c2530">+ SELECTOR: IProposerSelector</text>
+<text x="28.0" y="193.0" font-size="12.6" text-anchor="start" fill="#1c2530">+ TREASURY: address</text>
 <text x="28.0" y="209.60000000000002" font-size="12.6" text-anchor="start" fill="#1c2530">+ MIN_STAKE: uint64</text>
 <text x="28.0" y="226.20000000000002" font-size="12.6" text-anchor="start" fill="#1c2530">+ WITHDRAWAL_DELAY: uint64</text>
-<path d="M20 238.8L435 238.8" fill="none" stroke="#4a5663" stroke-width="1.5"/>
-<text x="28" y="253.8" font-size="12" text-anchor="start" fill="#5b6875" font-style="italic">функції</text>
-<text x="28.0" y="270.8" font-size="12.6" text-anchor="start" fill="#1c2530">+ addStake(id)</text>
-<text x="28.0" y="287.40000000000003" font-size="12.6" text-anchor="start" fill="#1c2530">+ freeze(id) «COURT»</text>
-<text x="28.0" y="304.0" font-size="12.6" text-anchor="start" fill="#1c2530">+ pause() «PAUSER»</text>
-<text x="28.0" y="320.6" font-size="12.6" text-anchor="start" fill="#1c2530">+ register(signer)</text>
-<text x="28.0" y="337.20000000000005" font-size="12.6" text-anchor="start" fill="#1c2530">+ requestExit(id)</text>
-<text x="28.0" y="353.8" font-size="12.6" text-anchor="start" fill="#1c2530">+ slash(id, penaltyBps, reporter) «COURT»</text>
-<text x="28.0" y="370.40000000000003" font-size="12.6" text-anchor="start" fill="#1c2530">+ unfreeze(id) «COURT»</text>
-<text x="28.0" y="387.0" font-size="12.6" text-anchor="start" fill="#1c2530">+ unpause() «ADMIN»</text>
-<text x="28.0" y="403.6" font-size="12.6" text-anchor="start" fill="#1c2530">+ validatorCount()</text>
-<text x="28.0" y="420.20000000000005" font-size="12.6" text-anchor="start" fill="#1c2530">+ validatorOf(id)</text>
-<text x="28.0" y="436.8" font-size="12.6" text-anchor="start" fill="#1c2530">+ withdraw(id)</text>
-<path d="M20 449.40000000000003L435 449.40000000000003" fill="none" stroke="#4a5663" stroke-width="1.5"/>
-<text x="28" y="464.40000000000003" font-size="12" text-anchor="start" fill="#5b6875" font-style="italic">події</text>
-<text x="28.0" y="481.40000000000003" font-size="12.6" text-anchor="start" fill="#1c2530">ExitRequested</text>
-<text x="28.0" y="498.00000000000006" font-size="12.6" text-anchor="start" fill="#1c2530">StakeIncreased</text>
-<text x="28.0" y="514.6" font-size="12.6" text-anchor="start" fill="#1c2530">StatusChanged</text>
-<text x="235.5" y="481.40000000000003" font-size="12.6" text-anchor="start" fill="#1c2530">ValidatorRegistered</text>
-<text x="235.5" y="498.00000000000006" font-size="12.6" text-anchor="start" fill="#1c2530">ValidatorSlashed</text>
-<text x="235.5" y="514.6" font-size="12.6" text-anchor="start" fill="#1c2530">Withdrawn</text>
-<path d="M20 527.2L435 527.2" fill="none" stroke="#4a5663" stroke-width="1.5"/>
-<text x="28" y="542.2" font-size="12" text-anchor="start" fill="#5b6875" font-style="italic">модифікатори</text>
-<text x="28.0" y="559.2" font-size="12.6" text-anchor="start" fill="#1c2530">onlyRole</text>
-<text x="28.0" y="575.8000000000001" font-size="12.6" text-anchor="start" fill="#1c2530">onlyValidatorOwner</text>
-<text x="235.5" y="559.2" font-size="12.6" text-anchor="start" fill="#1c2530">whenNotPaused</text>
-<text x="235.5" y="575.8000000000001" font-size="12.6" text-anchor="start" fill="#1c2530">nonReentrant</text>
+<text x="28.0" y="242.8" font-size="12.6" text-anchor="start" fill="#1c2530">+ REWARD_BPS: uint256 = 500</text>
+<path d="M20 255.39999999999998L435 255.39999999999998" fill="none" stroke="#4a5663" stroke-width="1.5"/>
+<text x="28" y="270.4" font-size="12" text-anchor="start" fill="#5b6875" font-style="italic">функції</text>
+<text x="28.0" y="287.4" font-size="12.6" text-anchor="start" fill="#1c2530">+ WITHDRAWAL_DELAY()</text>
+<text x="28.0" y="304.0" font-size="12.6" text-anchor="start" fill="#1c2530">+ addStake(id)</text>
+<text x="28.0" y="320.59999999999997" font-size="12.6" text-anchor="start" fill="#1c2530">+ claim()</text>
+<text x="28.0" y="337.2" font-size="12.6" text-anchor="start" fill="#1c2530">+ freeze(id) «COURT»</text>
+<text x="28.0" y="353.79999999999995" font-size="12.6" text-anchor="start" fill="#1c2530">+ pause() «PAUSER»</text>
+<text x="28.0" y="370.4" font-size="12.6" text-anchor="start" fill="#1c2530">+ register(signer, proof)</text>
+<text x="28.0" y="387.0" font-size="12.6" text-anchor="start" fill="#1c2530">+ requestExit(id)</text>
+<text x="28.0" y="403.6" font-size="12.6" text-anchor="start" fill="#1c2530">+ slash(id, penaltyBps, reporter) «COURT»</text>
+<text x="28.0" y="420.2" font-size="12.6" text-anchor="start" fill="#1c2530">+ unfreeze(id) «COURT»</text>
+<text x="28.0" y="436.79999999999995" font-size="12.6" text-anchor="start" fill="#1c2530">+ unpause() «ADMIN»</text>
+<text x="28.0" y="453.4" font-size="12.6" text-anchor="start" fill="#1c2530">+ validatorCount()</text>
+<text x="28.0" y="470.0" font-size="12.6" text-anchor="start" fill="#1c2530">+ validatorOf(id)</text>
+<text x="28.0" y="486.6" font-size="12.6" text-anchor="start" fill="#1c2530">+ withdraw(id)</text>
+<path d="M20 499.2L435 499.2" fill="none" stroke="#4a5663" stroke-width="1.5"/>
+<text x="28" y="514.2" font-size="12" text-anchor="start" fill="#5b6875" font-style="italic">події</text>
+<text x="28.0" y="531.2" font-size="12.6" text-anchor="start" fill="#1c2530">CreditClaimed</text>
+<text x="28.0" y="547.8000000000001" font-size="12.6" text-anchor="start" fill="#1c2530">ExitRequested</text>
+<text x="28.0" y="564.4000000000001" font-size="12.6" text-anchor="start" fill="#1c2530">StakeIncreased</text>
+<text x="28.0" y="581.0" font-size="12.6" text-anchor="start" fill="#1c2530">StatusChanged</text>
+<text x="235.5" y="531.2" font-size="12.6" text-anchor="start" fill="#1c2530">ValidatorRegistered</text>
+<text x="235.5" y="547.8000000000001" font-size="12.6" text-anchor="start" fill="#1c2530">ValidatorSlashed</text>
+<text x="235.5" y="564.4000000000001" font-size="12.6" text-anchor="start" fill="#1c2530">Withdrawn</text>
+<path d="M20 593.6L435 593.6" fill="none" stroke="#4a5663" stroke-width="1.5"/>
+<text x="28" y="608.6" font-size="12" text-anchor="start" fill="#5b6875" font-style="italic">модифікатори</text>
+<text x="28.0" y="625.6" font-size="12.6" text-anchor="start" fill="#1c2530">onlyRole</text>
+<text x="28.0" y="642.2" font-size="12.6" text-anchor="start" fill="#1c2530">onlyValidatorOwner</text>
+<text x="235.5" y="625.6" font-size="12.6" text-anchor="start" fill="#1c2530">whenNotPaused</text>
+<text x="235.5" y="642.2" font-size="12.6" text-anchor="start" fill="#1c2530">nonReentrant</text>
 <text x="227.5" y="50" font-size="16" text-anchor="middle" fill="#1c2530" font-weight="600">StakeManager</text>
-<text x="227.5" y="68" font-size="13" text-anchor="middle" fill="#1c2530" font-style="italic">extends AccessControl, Pausable, ReentrancyGuard</text>
-<rect x="465" y="30" width="415" height="494" fill="#fff" stroke="#1c2530" stroke-width="1.6"/><rect x="465" y="30" width="415" height="48" fill="#e3eefb" stroke="#1c2530" stroke-width="1.6"/>
+<text x="227.5" y="68" font-size="13" text-anchor="middle" fill="#1c2530" font-style="italic">extends AccessControl, Pausable, ReentrancyGuardTransient, EIP712</text>
+<rect x="465" y="30" width="415" height="477" fill="#fff" stroke="#1c2530" stroke-width="1.6"/><rect x="465" y="30" width="415" height="48" fill="#e3eefb" stroke="#1c2530" stroke-width="1.6"/>
 <path d="M465 78L880 78" fill="none" stroke="#4a5663" stroke-width="1.5"/>
 <text x="473" y="93" font-size="12" text-anchor="start" fill="#5b6875" font-style="italic">змінні стану</text>
-<text x="473.0" y="110.0" font-size="12.6" text-anchor="start" fill="#1c2530">- cases: mapping(uint256 =&gt; Case)</text>
-<text x="473.0" y="126.6" font-size="12.6" text-anchor="start" fill="#1c2530">- usedEvidence: mapping(bytes32 =&gt; bool)</text>
-<text x="473.0" y="143.2" font-size="12.6" text-anchor="start" fill="#1c2530">- count: uint256</text>
-<text x="473.0" y="159.8" font-size="12.6" text-anchor="start" fill="#1c2530">- stakes: IStakeManager</text>
-<text x="473.0" y="176.4" font-size="12.6" text-anchor="start" fill="#1c2530">- selector: IProposerSelector</text>
+<text x="473.0" y="110.0" font-size="12.6" text-anchor="start" fill="#1c2530">- _cases: mapping(uint256 =&gt; Case)</text>
+<text x="473.0" y="126.6" font-size="12.6" text-anchor="start" fill="#1c2530">+ evidenceUsed: mapping(bytes32 =&gt; bool)</text>
+<text x="473.0" y="143.2" font-size="12.6" text-anchor="start" fill="#1c2530">+ caseCount: uint256</text>
+<text x="473.0" y="159.8" font-size="12.6" text-anchor="start" fill="#1c2530">+ STAKES: IStakeManager</text>
+<text x="473.0" y="176.4" font-size="12.6" text-anchor="start" fill="#1c2530">+ SELECTOR: IProposerSelector</text>
 <text x="473.0" y="193.0" font-size="12.6" text-anchor="start" fill="#1c2530">+ APPEAL_WINDOW: uint64</text>
 <text x="473.0" y="209.60000000000002" font-size="12.6" text-anchor="start" fill="#1c2530">+ RULING_WINDOW: uint64</text>
 <text x="473.0" y="226.20000000000002" font-size="12.6" text-anchor="start" fill="#1c2530">+ EVIDENCE_EPOCHS: uint64</text>
 <text x="473.0" y="242.8" font-size="12.6" text-anchor="start" fill="#1c2530">+ BASE_PENALTY: uint16 = 2000</text>
 <path d="M465 255.39999999999998L880 255.39999999999998" fill="none" stroke="#4a5663" stroke-width="1.5"/>
 <text x="473" y="270.4" font-size="12" text-anchor="start" fill="#5b6875" font-style="italic">функції</text>
-<text x="473.0" y="287.4" font-size="12.6" text-anchor="start" fill="#1c2530">+ appeal(caseId, appealCid)</text>
+<text x="473.0" y="287.4" font-size="12.6" text-anchor="start" fill="#1c2530">+ appeal(caseId, appealHash)</text>
 <text x="473.0" y="304.0" font-size="12.6" text-anchor="start" fill="#1c2530">+ caseCount()</text>
 <text x="473.0" y="320.59999999999997" font-size="12.6" text-anchor="start" fill="#1c2530">+ caseOf(caseId)</text>
 <text x="473.0" y="337.2" font-size="12.6" text-anchor="start" fill="#1c2530">+ finalize(caseId)</text>
@@ -67,98 +71,104 @@
 <path d="M465 460.8L880 460.8" fill="none" stroke="#4a5663" stroke-width="1.5"/>
 <text x="473" y="475.8" font-size="12" text-anchor="start" fill="#5b6875" font-style="italic">модифікатори</text>
 <text x="473.0" y="492.8" font-size="12.6" text-anchor="start" fill="#1c2530">onlyRole</text>
-<text x="473.0" y="509.40000000000003" font-size="12.6" text-anchor="start" fill="#1c2530">onlyValidatorOwner</text>
-<text x="680.5" y="492.8" font-size="12.6" text-anchor="start" fill="#1c2530">nonReentrant</text>
 <text x="672.5" y="50" font-size="16" text-anchor="middle" fill="#1c2530" font-weight="600">SlashingCourt</text>
-<text x="672.5" y="68" font-size="13" text-anchor="middle" fill="#1c2530" font-style="italic">extends AccessControl, ReentrancyGuard, EIP712</text>
-<rect x="20" y="652.4000000000001" width="860" height="477" fill="#fff" stroke="#1c2530" stroke-width="1.6"/><rect x="20" y="652.4000000000001" width="860" height="48" fill="#e3eefb" stroke="#1c2530" stroke-width="1.6"/>
-<path d="M20 700.4000000000001L880 700.4000000000001" fill="none" stroke="#4a5663" stroke-width="1.5"/>
-<text x="28" y="715.4000000000001" font-size="12" text-anchor="start" fill="#5b6875" font-style="italic">змінні стану</text>
-<text x="28.0" y="732.4000000000001" font-size="12.6" text-anchor="start" fill="#1c2530">- nodes: uint256[] (дерево ваг)</text>
-<text x="28.0" y="749.0000000000001" font-size="12.6" text-anchor="start" fill="#1c2530">- reputation: mapping(uint32 =&gt; uint16)</text>
-<text x="28.0" y="765.6000000000001" font-size="12.6" text-anchor="start" fill="#1c2530">- activeStake: mapping(uint32 =&gt; uint64)</text>
-<text x="28.0" y="782.2" font-size="12.6" text-anchor="start" fill="#1c2530">- models: mapping(bytes32 =&gt; Model)</text>
-<text x="28.0" y="798.8000000000001" font-size="12.6" text-anchor="start" fill="#1c2530">- rounds: mapping(uint64 =&gt; Round)</text>
-<text x="28.0" y="815.4000000000001" font-size="12.6" text-anchor="start" fill="#1c2530">- seeds: mapping(uint64 =&gt; bytes32)</text>
-<text x="28.0" y="832.0000000000001" font-size="12.6" text-anchor="start" fill="#1c2530">- proposers: mapping(uint256 =&gt; uint32)</text>
-<text x="458.0" y="732.4000000000001" font-size="12.6" text-anchor="start" fill="#1c2530">- activeModel: bytes32</text>
-<text x="458.0" y="749.0000000000001" font-size="12.6" text-anchor="start" fill="#1c2530">- lastRound: uint64</text>
-<text x="458.0" y="765.6000000000001" font-size="12.6" text-anchor="start" fill="#1c2530">+ MAX_DROP: uint16 = 1000</text>
-<text x="458.0" y="782.2" font-size="12.6" text-anchor="start" fill="#1c2530">+ MAX_RISE: uint16 = 250</text>
-<text x="458.0" y="798.8000000000001" font-size="12.6" text-anchor="start" fill="#1c2530">+ MIN_REPUTATION: uint16 = 1000</text>
-<text x="458.0" y="815.4000000000001" font-size="12.6" text-anchor="start" fill="#1c2530">+ START_REPUTATION: uint16 = 5000</text>
-<text x="458.0" y="832.0000000000001" font-size="12.6" text-anchor="start" fill="#1c2530">+ ROUND_EPOCHS: uint64 = 20</text>
-<path d="M20 844.6000000000001L880 844.6000000000001" fill="none" stroke="#4a5663" stroke-width="1.5"/>
-<text x="28" y="859.6000000000001" font-size="12" text-anchor="start" fill="#5b6875" font-style="italic">функції</text>
-<text x="28.0" y="876.6000000000001" font-size="12.6" text-anchor="start" fill="#1c2530">+ activateModel(modelHash) «MODEL_ADMIN»</text>
-<text x="28.0" y="893.2000000000002" font-size="12.6" text-anchor="start" fill="#1c2530">+ currentEpoch()</text>
-<text x="28.0" y="909.8000000000002" font-size="12.6" text-anchor="start" fill="#1c2530">+ modelOf(modelHash)</text>
-<text x="28.0" y="926.4000000000001" font-size="12.6" text-anchor="start" fill="#1c2530">+ pause() «PAUSER»</text>
-<text x="28.0" y="943.0000000000001" font-size="12.6" text-anchor="start" fill="#1c2530">+ proposerOf(epoch, slot)</text>
-<text x="28.0" y="959.6000000000001" font-size="12.6" text-anchor="start" fill="#1c2530">+ registerModel(modelHash, cid) «MODEL_ADMIN»</text>
-<text x="28.0" y="976.2000000000002" font-size="12.6" text-anchor="start" fill="#1c2530">+ reputationOf(id)</text>
-<text x="28.0" y="992.8000000000002" font-size="12.6" text-anchor="start" fill="#1c2530">+ revokeModel(modelHash) «MODEL_ADMIN»</text>
-<text x="28.0" y="1009.4000000000001" font-size="12.6" text-anchor="start" fill="#1c2530">+ roundOf(round)</text>
-<text x="458.0" y="876.6000000000001" font-size="12.6" text-anchor="start" fill="#1c2530">+ selectProposer(slot)</text>
-<text x="458.0" y="893.2000000000002" font-size="12.6" text-anchor="start" fill="#1c2530">+ startEpoch()</text>
-<text x="458.0" y="909.8000000000002" font-size="12.6" text-anchor="start" fill="#1c2530">+ submitReputations(round, epoch, modelHash, inputHash, ids,</text>
-<text x="458.0" y="926.4000000000001" font-size="12.6" text-anchor="start" fill="#1c2530">      targets) «ORACLE»</text>
-<text x="458.0" y="943.0000000000001" font-size="12.6" text-anchor="start" fill="#1c2530">+ syncStake(id, activeStakeGwei) «STAKE»</text>
-<text x="458.0" y="959.6000000000001" font-size="12.6" text-anchor="start" fill="#1c2530">+ totalWeight()</text>
-<text x="458.0" y="976.2000000000002" font-size="12.6" text-anchor="start" fill="#1c2530">+ unpause() «ADMIN»</text>
-<text x="458.0" y="992.8000000000002" font-size="12.6" text-anchor="start" fill="#1c2530">+ weightOf(id)</text>
-<path d="M20 1022.0000000000002L880 1022.0000000000002" fill="none" stroke="#4a5663" stroke-width="1.5"/>
-<text x="28" y="1037.0000000000002" font-size="12" text-anchor="start" fill="#5b6875" font-style="italic">події</text>
-<text x="28.0" y="1054.0000000000002" font-size="12.6" text-anchor="start" fill="#1c2530">EpochStarted</text>
-<text x="28.0" y="1070.6000000000001" font-size="12.6" text-anchor="start" fill="#1c2530">ModelActivated</text>
-<text x="243.0" y="1054.0000000000002" font-size="12.6" text-anchor="start" fill="#1c2530">ModelRegistered</text>
-<text x="243.0" y="1070.6000000000001" font-size="12.6" text-anchor="start" fill="#1c2530">ModelRevoked</text>
-<text x="458.0" y="1054.0000000000002" font-size="12.6" text-anchor="start" fill="#1c2530">ProposerSelected</text>
-<text x="458.0" y="1070.6000000000001" font-size="12.6" text-anchor="start" fill="#1c2530">ReputationChanged</text>
-<text x="673.0" y="1054.0000000000002" font-size="12.6" text-anchor="start" fill="#1c2530">RoundSubmitted</text>
-<text x="673.0" y="1070.6000000000001" font-size="12.6" text-anchor="start" fill="#1c2530">WeightChanged</text>
-<path d="M20 1083.2000000000003L880 1083.2000000000003" fill="none" stroke="#4a5663" stroke-width="1.5"/>
-<text x="28" y="1098.2000000000003" font-size="12" text-anchor="start" fill="#5b6875" font-style="italic">модифікатори</text>
-<text x="28.0" y="1115.2000000000003" font-size="12.6" text-anchor="start" fill="#1c2530">onlyRole</text>
-<text x="243.0" y="1115.2000000000003" font-size="12.6" text-anchor="start" fill="#1c2530">whenNotPaused</text>
-<text x="450.0" y="672.4000000000001" font-size="16" text-anchor="middle" fill="#1c2530" font-weight="600">ProposerSelector</text>
-<text x="450.0" y="690.4000000000001" font-size="13" text-anchor="middle" fill="#1c2530" font-style="italic">extends AccessControl, Pausable</text>
+<text x="672.5" y="68" font-size="13" text-anchor="middle" fill="#1c2530" font-style="italic">extends AccessControl, EIP712</text>
+<rect x="20" y="718.8000000000001" width="860" height="527" fill="#fff" stroke="#1c2530" stroke-width="1.6"/><rect x="20" y="718.8000000000001" width="860" height="48" fill="#e3eefb" stroke="#1c2530" stroke-width="1.6"/>
+<path d="M20 766.8000000000001L880 766.8000000000001" fill="none" stroke="#4a5663" stroke-width="1.5"/>
+<text x="28" y="781.8000000000001" font-size="12" text-anchor="start" fill="#5b6875" font-style="italic">змінні стану</text>
+<text x="28.0" y="798.8000000000001" font-size="12.6" text-anchor="start" fill="#1c2530">- _pairs: mapping(uint256 =&gt; uint256)</text>
+<text x="28.0" y="815.4000000000001" font-size="12.6" text-anchor="start" fill="#1c2530">- _entries: mapping(uint32 =&gt; Entry)</text>
+<text x="28.0" y="832.0000000000001" font-size="12.6" text-anchor="start" fill="#1c2530">- _models: mapping(bytes32 =&gt; Model)</text>
+<text x="28.0" y="848.6" font-size="12.6" text-anchor="start" fill="#1c2530">- _rounds: mapping(uint64 =&gt; Round)</text>
+<text x="28.0" y="865.2" font-size="12.6" text-anchor="start" fill="#1c2530">- _proposers: mapping(uint64 =&gt; mapping(uint8 =&gt; uint32))</text>
+<text x="28.0" y="881.8000000000001" font-size="12.6" text-anchor="start" fill="#1c2530">+ seedOf: mapping(uint64 =&gt; bytes32)</text>
+<text x="28.0" y="898.4000000000001" font-size="12.6" text-anchor="start" fill="#1c2530">+ activeModel: bytes32</text>
+<text x="28.0" y="915.0000000000001" font-size="12.6" text-anchor="start" fill="#1c2530">+ oracle: address</text>
+<text x="458.0" y="798.8000000000001" font-size="12.6" text-anchor="start" fill="#1c2530">+ lastRound, startedEpoch, seedBlock: uint64</text>
+<text x="458.0" y="815.4000000000001" font-size="12.6" text-anchor="start" fill="#1c2530">+ EPOCH_DURATION, ROUND_EPOCHS, GENESIS: uint64</text>
+<text x="458.0" y="832.0000000000001" font-size="12.6" text-anchor="start" fill="#1c2530">+ MAX_DROP: uint16 = 1000</text>
+<text x="458.0" y="848.6" font-size="12.6" text-anchor="start" fill="#1c2530">+ MAX_RISE: uint16 = 250</text>
+<text x="458.0" y="865.2" font-size="12.6" text-anchor="start" fill="#1c2530">+ MIN_REPUTATION: uint16 = 1000</text>
+<text x="458.0" y="881.8000000000001" font-size="12.6" text-anchor="start" fill="#1c2530">+ START_REPUTATION: uint16 = 5000</text>
+<text x="458.0" y="898.4000000000001" font-size="12.6" text-anchor="start" fill="#1c2530">+ CAPACITY: uint256 = 1024</text>
+<text x="458.0" y="915.0000000000001" font-size="12.6" text-anchor="start" fill="#1c2530">+ SLOTS: uint8 = 32</text>
+<path d="M20 927.6000000000001L880 927.6000000000001" fill="none" stroke="#4a5663" stroke-width="1.5"/>
+<text x="28" y="942.6000000000001" font-size="12" text-anchor="start" fill="#5b6875" font-style="italic">функції</text>
+<text x="28.0" y="959.6000000000001" font-size="12.6" text-anchor="start" fill="#1c2530">+ EPOCH_DURATION()</text>
+<text x="28.0" y="976.2000000000002" font-size="12.6" text-anchor="start" fill="#1c2530">+ activateModel(modelHash) «MODEL_ADMIN»</text>
+<text x="28.0" y="992.8000000000002" font-size="12.6" text-anchor="start" fill="#1c2530">+ currentEpoch()</text>
+<text x="28.0" y="1009.4000000000001" font-size="12.6" text-anchor="start" fill="#1c2530">+ modelOf(modelHash)</text>
+<text x="28.0" y="1026.0000000000002" font-size="12.6" text-anchor="start" fill="#1c2530">+ pause() «PAUSER»</text>
+<text x="28.0" y="1042.6000000000001" font-size="12.6" text-anchor="start" fill="#1c2530">+ proposerOf(epoch, slot)</text>
+<text x="28.0" y="1059.2" font-size="12.6" text-anchor="start" fill="#1c2530">+ registerModel(modelHash, cid) «MODEL_ADMIN»</text>
+<text x="28.0" y="1075.8000000000002" font-size="12.6" text-anchor="start" fill="#1c2530">+ replaceOracle(newOracle) «ADMIN»</text>
+<text x="28.0" y="1092.4" font-size="12.6" text-anchor="start" fill="#1c2530">+ reputationOf(id)</text>
+<text x="28.0" y="1109.0000000000002" font-size="12.6" text-anchor="start" fill="#1c2530">+ revokeModel(modelHash) «MODEL_ADMIN»</text>
+<text x="458.0" y="959.6000000000001" font-size="12.6" text-anchor="start" fill="#1c2530">+ roundOf(round)</text>
+<text x="458.0" y="976.2000000000002" font-size="12.6" text-anchor="start" fill="#1c2530">+ selectProposer(slot)</text>
+<text x="458.0" y="992.8000000000002" font-size="12.6" text-anchor="start" fill="#1c2530">+ startEpoch()</text>
+<text x="458.0" y="1009.4000000000001" font-size="12.6" text-anchor="start" fill="#1c2530">+ submitReputations(round, epoch, modelHash, inputHash, ids,</text>
+<text x="458.0" y="1026.0000000000002" font-size="12.6" text-anchor="start" fill="#1c2530">      targets) «ORACLE»</text>
+<text x="458.0" y="1042.6000000000001" font-size="12.6" text-anchor="start" fill="#1c2530">+ syncStake(id, activeStakeGwei) «STAKE»</text>
+<text x="458.0" y="1059.2" font-size="12.6" text-anchor="start" fill="#1c2530">+ totalWeight()</text>
+<text x="458.0" y="1075.8000000000002" font-size="12.6" text-anchor="start" fill="#1c2530">+ unpause() «ADMIN»</text>
+<text x="458.0" y="1092.4" font-size="12.6" text-anchor="start" fill="#1c2530">+ weightOf(id)</text>
+<path d="M20 1121.6000000000001L880 1121.6000000000001" fill="none" stroke="#4a5663" stroke-width="1.5"/>
+<text x="28" y="1136.6000000000001" font-size="12" text-anchor="start" fill="#5b6875" font-style="italic">події</text>
+<text x="28.0" y="1153.6000000000001" font-size="12.6" text-anchor="start" fill="#1c2530">ActiveStakeChanged</text>
+<text x="28.0" y="1170.2" font-size="12.6" text-anchor="start" fill="#1c2530">EpochStarted</text>
+<text x="28.0" y="1186.8000000000002" font-size="12.6" text-anchor="start" fill="#1c2530">ModelActivated</text>
+<text x="243.0" y="1153.6000000000001" font-size="12.6" text-anchor="start" fill="#1c2530">ModelRegistered</text>
+<text x="243.0" y="1170.2" font-size="12.6" text-anchor="start" fill="#1c2530">ModelRevoked</text>
+<text x="243.0" y="1186.8000000000002" font-size="12.6" text-anchor="start" fill="#1c2530">OracleReplaced</text>
+<text x="458.0" y="1153.6000000000001" font-size="12.6" text-anchor="start" fill="#1c2530">ProposerSelected</text>
+<text x="458.0" y="1170.2" font-size="12.6" text-anchor="start" fill="#1c2530">ReputationChanged</text>
+<text x="458.0" y="1186.8000000000002" font-size="12.6" text-anchor="start" fill="#1c2530">RoundSubmitted</text>
+<text x="673.0" y="1153.6000000000001" font-size="12.6" text-anchor="start" fill="#1c2530">SeedFixed</text>
+<path d="M20 1199.4L880 1199.4" fill="none" stroke="#4a5663" stroke-width="1.5"/>
+<text x="28" y="1214.4" font-size="12" text-anchor="start" fill="#5b6875" font-style="italic">модифікатори</text>
+<text x="28.0" y="1231.4" font-size="12.6" text-anchor="start" fill="#1c2530">onlyRole</text>
+<text x="243.0" y="1231.4" font-size="12.6" text-anchor="start" fill="#1c2530">whenNotPaused</text>
+<text x="450.0" y="738.8000000000001" font-size="16" text-anchor="middle" fill="#1c2530" font-weight="600">ProposerSelector</text>
+<text x="450.0" y="756.8000000000001" font-size="13" text-anchor="middle" fill="#1c2530" font-style="italic">extends AccessControl, Pausable</text>
 <path d="M465 90L435 90" fill="none" stroke="#4a5663" stroke-width="1.5" stroke-dasharray="6 4" marker-end="url(#open)"/>
-<path d="M225 590.4000000000001L225 652.4000000000001" fill="none" stroke="#4a5663" stroke-width="1.5" stroke-dasharray="6 4" marker-end="url(#open)"/>
-<path d="M670 524.0L670 652.4000000000001" fill="none" stroke="#4a5663" stroke-width="1.5" stroke-dasharray="6 4" marker-end="url(#open)"/>
-<rect x="20" y="1151.8000000000002" width="200" height="129.60000000000002" rx="0" fill="#fff" stroke="#4a5663" stroke-width="1.4"/>
-<rect x="20" y="1151.8000000000002" width="200" height="24" rx="0" fill="#e2f4ec" stroke="#4a5663" stroke-width="1.4"/>
-<text x="120" y="1168.8000000000002" font-size="13.5" text-anchor="middle" fill="#1c2530" font-weight="600">«struct» Validator</text>
-<text x="28" y="1192.8000000000002" font-size="12.6" text-anchor="start" fill="#1c2530">owner: address</text>
-<text x="28" y="1209.4" font-size="12.6" text-anchor="start" fill="#1c2530">stakeGwei: uint64</text>
-<text x="28" y="1226.0000000000002" font-size="12.6" text-anchor="start" fill="#1c2530">status: Status</text>
-<text x="28" y="1242.6000000000001" font-size="12.6" text-anchor="start" fill="#1c2530">signer: address</text>
-<text x="28" y="1259.2000000000003" font-size="12.6" text-anchor="start" fill="#1c2530">withdrawableAt: uint64</text>
-<rect x="240" y="1151.8000000000002" width="200" height="129.60000000000002" rx="0" fill="#fff" stroke="#4a5663" stroke-width="1.4"/>
-<rect x="240" y="1151.8000000000002" width="200" height="24" rx="0" fill="#e2f4ec" stroke="#4a5663" stroke-width="1.4"/>
-<text x="340" y="1168.8000000000002" font-size="13.5" text-anchor="middle" fill="#1c2530" font-weight="600">«struct» Case</text>
-<text x="248" y="1192.8000000000002" font-size="12.6" text-anchor="start" fill="#1c2530">validatorId: uint32</text>
-<text x="248" y="1209.4" font-size="12.6" text-anchor="start" fill="#1c2530">status: CaseStatus</text>
-<text x="248" y="1226.0000000000002" font-size="12.6" text-anchor="start" fill="#1c2530">deadline: uint64</text>
-<text x="248" y="1242.6000000000001" font-size="12.6" text-anchor="start" fill="#1c2530">reporter: address</text>
-<text x="248" y="1259.2000000000003" font-size="12.6" text-anchor="start" fill="#1c2530">evidenceHash: bytes32</text>
-<text x="248" y="1275.8000000000002" font-size="12.6" text-anchor="start" fill="#1c2530">appealCid: string</text>
-<rect x="460" y="1151.8000000000002" width="200" height="129.60000000000002" rx="0" fill="#fff" stroke="#4a5663" stroke-width="1.4"/>
-<rect x="460" y="1151.8000000000002" width="200" height="24" rx="0" fill="#e2f4ec" stroke="#4a5663" stroke-width="1.4"/>
-<text x="560" y="1168.8000000000002" font-size="13.5" text-anchor="middle" fill="#1c2530" font-weight="600">«struct» Round</text>
-<text x="468" y="1192.8000000000002" font-size="12.6" text-anchor="start" fill="#1c2530">modelHash: bytes32</text>
-<text x="468" y="1209.4" font-size="12.6" text-anchor="start" fill="#1c2530">inputHash: bytes32</text>
-<text x="468" y="1226.0000000000002" font-size="12.6" text-anchor="start" fill="#1c2530">epoch: uint64</text>
-<text x="468" y="1242.6000000000001" font-size="12.6" text-anchor="start" fill="#1c2530">submittedAt: uint64</text>
-<rect x="680" y="1151.8000000000002" width="200" height="129.60000000000002" rx="0" fill="#fff" stroke="#4a5663" stroke-width="1.4"/>
-<rect x="680" y="1151.8000000000002" width="200" height="24" rx="0" fill="#e2f4ec" stroke="#4a5663" stroke-width="1.4"/>
-<text x="780" y="1168.8000000000002" font-size="13.5" text-anchor="middle" fill="#1c2530" font-weight="600">«struct» Model</text>
-<text x="688" y="1192.8000000000002" font-size="12.6" text-anchor="start" fill="#1c2530">cid: string</text>
-<text x="688" y="1209.4" font-size="12.6" text-anchor="start" fill="#1c2530">registeredAt: uint64</text>
-<text x="688" y="1226.0000000000002" font-size="12.6" text-anchor="start" fill="#1c2530">revoked: bool</text>
+<path d="M225 656.8000000000001L225 718.8000000000001" fill="none" stroke="#4a5663" stroke-width="1.5" stroke-dasharray="6 4" marker-end="url(#open)"/>
+<path d="M670 507.40000000000003L670 718.8000000000001" fill="none" stroke="#4a5663" stroke-width="1.5" stroke-dasharray="6 4" marker-end="url(#open)"/>
+<rect x="20" y="1268.0" width="200" height="129.60000000000002" rx="0" fill="#fff" stroke="#4a5663" stroke-width="1.4"/>
+<rect x="20" y="1268.0" width="200" height="24" rx="0" fill="#e2f4ec" stroke="#4a5663" stroke-width="1.4"/>
+<text x="120" y="1285.0" font-size="13.5" text-anchor="middle" fill="#1c2530" font-weight="600">«struct» Validator</text>
+<text x="28" y="1309.0" font-size="12.6" text-anchor="start" fill="#1c2530">owner: address</text>
+<text x="28" y="1325.6" font-size="12.6" text-anchor="start" fill="#1c2530">stakeGwei: uint64</text>
+<text x="28" y="1342.2" font-size="12.6" text-anchor="start" fill="#1c2530">status: Status</text>
+<text x="28" y="1358.8" font-size="12.6" text-anchor="start" fill="#1c2530">signer: address</text>
+<text x="28" y="1375.4" font-size="12.6" text-anchor="start" fill="#1c2530">withdrawableAt: uint64</text>
+<rect x="240" y="1268.0" width="200" height="129.60000000000002" rx="0" fill="#fff" stroke="#4a5663" stroke-width="1.4"/>
+<rect x="240" y="1268.0" width="200" height="24" rx="0" fill="#e2f4ec" stroke="#4a5663" stroke-width="1.4"/>
+<text x="340" y="1285.0" font-size="13.5" text-anchor="middle" fill="#1c2530" font-weight="600">«struct» Case</text>
+<text x="248" y="1309.0" font-size="12.6" text-anchor="start" fill="#1c2530">validatorId: uint32</text>
+<text x="248" y="1325.6" font-size="12.6" text-anchor="start" fill="#1c2530">status: CaseStatus</text>
+<text x="248" y="1342.2" font-size="12.6" text-anchor="start" fill="#1c2530">deadline: uint64</text>
+<text x="248" y="1358.8" font-size="12.6" text-anchor="start" fill="#1c2530">reporter: address</text>
+<text x="248" y="1375.4" font-size="12.6" text-anchor="start" fill="#1c2530">evidenceHash: bytes32</text>
+<text x="248" y="1392.0" font-size="12.6" text-anchor="start" fill="#1c2530">appealHash: bytes32</text>
+<rect x="460" y="1268.0" width="200" height="129.60000000000002" rx="0" fill="#fff" stroke="#4a5663" stroke-width="1.4"/>
+<rect x="460" y="1268.0" width="200" height="24" rx="0" fill="#e2f4ec" stroke="#4a5663" stroke-width="1.4"/>
+<text x="560" y="1285.0" font-size="13.5" text-anchor="middle" fill="#1c2530" font-weight="600">«struct» Round</text>
+<text x="468" y="1309.0" font-size="12.6" text-anchor="start" fill="#1c2530">modelHash: bytes32</text>
+<text x="468" y="1325.6" font-size="12.6" text-anchor="start" fill="#1c2530">inputHash: bytes32</text>
+<text x="468" y="1342.2" font-size="12.6" text-anchor="start" fill="#1c2530">resultHash: bytes32</text>
+<text x="468" y="1358.8" font-size="12.6" text-anchor="start" fill="#1c2530">epoch: uint64</text>
+<text x="468" y="1375.4" font-size="12.6" text-anchor="start" fill="#1c2530">submittedAt: uint64</text>
+<text x="468" y="1392.0" font-size="12.6" text-anchor="start" fill="#1c2530">oracle: address</text>
+<rect x="680" y="1268.0" width="200" height="129.60000000000002" rx="0" fill="#fff" stroke="#4a5663" stroke-width="1.4"/>
+<rect x="680" y="1268.0" width="200" height="24" rx="0" fill="#e2f4ec" stroke="#4a5663" stroke-width="1.4"/>
+<text x="780" y="1285.0" font-size="13.5" text-anchor="middle" fill="#1c2530" font-weight="600">«struct» Model</text>
+<text x="688" y="1309.0" font-size="12.6" text-anchor="start" fill="#1c2530">cid: string</text>
+<text x="688" y="1325.6" font-size="12.6" text-anchor="start" fill="#1c2530">registeredAt: uint64</text>
+<text x="688" y="1342.2" font-size="12.6" text-anchor="start" fill="#1c2530">revoked: bool</text>
 <rect x="366" y="9" width="167" height="15" fill="#fff"/>
 <text x="450" y="20" font-size="13" text-anchor="middle" fill="#1c2530">freeze, unfreeze, slash</text>
-<rect x="189" y="611" width="72" height="16" fill="#fff"/>
-<text x="225.0" y="622.4000000000001" font-size="13.5" text-anchor="middle" fill="#1c2530">syncStake</text>
-<rect x="623" y="611" width="93" height="16" fill="#fff"/>
-<text x="670.0" y="622.4000000000001" font-size="13.5" text-anchor="middle" fill="#1c2530">currentEpoch</text></svg>
+<rect x="189" y="677" width="72" height="16" fill="#fff"/>
+<text x="225.0" y="688.8000000000001" font-size="13.5" text-anchor="middle" fill="#1c2530">syncStake</text>
+<rect x="623" y="677" width="93" height="16" fill="#fff"/>
+<text x="670.0" y="688.8000000000001" font-size="13.5" text-anchor="middle" fill="#1c2530">currentEpoch</text></svg>
