@@ -349,5 +349,23 @@
     "block": 12392597,
     "gas": 44558,
     "status": 1
+  },
+  {
+    "step": "Реєстрація моделі v1",
+    "hash": "0x61162857917ce84c85fd5665410f26de42ce1e1e3da8f5191dc81e4cc22a0434",
+    "from": "0x5300ca0a44674c6D73B803D855b4bbfA862330Dd",
+    "nonce": 28,
+    "block": 12392929,
+    "gas": 463648,
+    "status": 1
+  },
+  {
+    "step": "Активація моделі v1",
+    "hash": "0x7889bbac45d67cf45ecafdc3772b19e309578bc36ee9fdbc3088f24aeddbce6d",
+    "from": "0x5300ca0a44674c6D73B803D855b4bbfA862330Dd",
+    "nonce": 29,
+    "block": 12392931,
+    "gas": 33907,
+    "status": 1
   }
 ]

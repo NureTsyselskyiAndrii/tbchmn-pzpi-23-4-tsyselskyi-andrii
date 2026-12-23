@@ -91,7 +91,14 @@ async function verify(number, out) {
       out.textContent = `Файл підмінено. У контракті ${short(record.inputHash)}, у файлі ${short(actual)}.`
       return
     }
-    const again = await api(`rounds/${number}/recalculate`)
+    const again = await api(`rounds/${number}/recalculate`).catch((error) => {
+      if (error.status === 404 || error.status === 422) return null
+      throw error
+    })
+    if (!again) {
+      out.textContent = 'Файл справжній. Оракул не має даних для повторного розрахунку.'
+      return
+    }
     const result = keccak256(AbiCoder.defaultAbiCoder().encode(['uint32[]', 'uint16[]'], [again.ids, again.targets]))
     const good = result === record.resultHash && again.model === record.modelHash
     out.className = good ? 'good' : 'bad'

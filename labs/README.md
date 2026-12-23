@@ -120,7 +120,7 @@ npm run verify:sepolia
 | `StakeManager` | [0x1ddc8382b444278811c8eFdA670c613941362830](https://eth-sepolia.blockscout.com/address/0x1ddc8382b444278811c8eFdA670c613941362830?tab=contract) |
 | `SlashingCourt` | [0x2e7300fEDC19bF73837f054fC4dE441d14925f86](https://eth-sepolia.blockscout.com/address/0x2e7300fEDC19bF73837f054fC4dE441d14925f86?tab=contract) |
 
-Хеші всіх транзакцій сценарію є в `deployments/sepolia-journal.json`, файли раундів – у `deployments/sepolia-files`.
+Хеші транзакцій сценарію є в `deployments/sepolia-journal.json`, раунди навченої моделі – у `deployments/sepolia-oracle.json`, файли раундів – у `deployments/sepolia-files`.
 
 ### Модель і оракул у Sepolia
 
