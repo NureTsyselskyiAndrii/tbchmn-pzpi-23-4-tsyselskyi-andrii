@@ -1,6 +1,8 @@
 import json
 import os
 import signal
+import sqlite3
+import sys
 import threading
 import time
 
@@ -43,6 +45,7 @@ class Oracle:
     def __init__(self, config, store: Store, key: str, feed: Feed | None = None, providers=None, wait=time.sleep):
         self.config, self.store, self.wait = config, store, wait
         self.nodes = providers or [Web3(Web3.HTTPProvider(url, request_kwargs={"timeout": 15})) for url in config.rpc_urls]
+        self.current = 0
         self.account = Web3().eth.account.from_key(key)
         self.feed = feed or Feed(config.telemetry_seed, lambda: store.value("fault"))
         self.errors = error_names(config.abis)
@@ -50,13 +53,14 @@ class Oracle:
 
     def ask(self, what: str, action, attempts: int = 6):
         for attempt in range(attempts):
-            node = self.nodes[attempt % len(self.nodes)]
+            node = self.nodes[self.current]
             try:
                 return action(node)
             except (ContractCustomError, TransactionNotFound, Refused):
                 raise
             except Exception as error:
                 last = attempt == attempts - 1
+                self.current = (self.current + 1) % len(self.nodes)
                 pause = min(30, 2 ** attempt)
                 self.store.log("Збій зв'язку", "error" if last else "warn", what=what, attempt=attempt + 1, error=type(error).__name__, retry_in=None if last else pause)
                 if last:
@@ -198,6 +202,8 @@ class Oracle:
             self.ask("надсилання", lambda node: self.broadcast(node, row["raw"]))
         except ConnectionError:
             return 0
+        except ContractCustomError as error:
+            self.store.log("Вузол повідомив про відмову контракту", "warn", round=row["round"], error=self.errors.get(str(error.data or error.args[0])[2:10], str(error)))
         self.store.run("UPDATE rounds SET sent_at = ? WHERE round = ?", time.time(), row["round"])
         self.store.log("Транзакцію надіслано", round=row["round"], tx=json.loads(row["hashes"])[-1])
         return self.finish_now(row)
@@ -262,6 +268,8 @@ class Oracle:
             self.store.save("heartbeat", {"at": time.time(), "address": self.account.address, "ok": False, "error": str(error)})
         except Refused as error:
             self.warn("refused", REFUSED, error=str(error))
+        except sqlite3.OperationalError as error:
+            print(f"База недоступна, повтор на наступному кроці: {error}", file=sys.stderr, flush=True)
         return 0
 
 

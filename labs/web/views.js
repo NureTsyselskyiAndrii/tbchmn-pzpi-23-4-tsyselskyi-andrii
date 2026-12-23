@@ -153,11 +153,12 @@ export async function mine({ act }) {
       el('form', { onsubmit: (e) => {
         e.preventDefault()
         const { text } = values(e.target)
-        act('Апеляція', async ({ court }) => {
-          const { hash } = await api('files', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ caseId: id, validatorId: Number(data.validatorId), text }) })
+        act('Апеляція', async ({ court, signer }) => {
+          const signature = await signer.signMessage(`Апеляція у справі ${id}, валідатор ${data.validatorId}\n\n${text}`)
+          const { hash } = await api('files', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ caseId: id, validatorId: Number(data.validatorId), text, signature }) })
           return court.appeal(id, hash)
         })
-      } }, field('Пояснення', el('textarea', { name: 'text', required: true, minLength: 10, maxLength: 2000, rows: 3 })), el('button', { className: 'main', textContent: 'Подати апеляцію' })))),
+      } }, field('Пояснення', el('textarea', { name: 'text', required: true, minLength: 10, maxLength: 2000, rows: 3 })), el('button', { className: 'main', textContent: 'Подати апеляцію' }), muted('Гаманець попросить два підтвердження: підпис пояснення і транзакцію.')))),
     own.length ? null : section('Новий валідатор', register),
     credit ? section('Нарахування', el('p', { textContent: `Доступно ${ether(credit / 10n ** 9n)}.` }), el('div', {}, button('Забрати', () => act('Виплата', ({ stakes }) => stakes.claim()), 'main'))) : null,
   ]

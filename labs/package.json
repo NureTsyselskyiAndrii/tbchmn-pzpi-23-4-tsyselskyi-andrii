@@ -10,7 +10,7 @@
     "build": "hardhat build",
     "test": "hardhat test mocha",
     "test:fuzz": "hardhat test solidity",
-    "coverage": "hardhat test mocha --coverage",
+    "coverage": "hardhat test mocha --coverage && hardhat build --force",
     "coverage:branches": "node scripts/branch-coverage.ts",
     "gas": "hardhat run scripts/gas-report.ts",
     "slither": "node scripts/slither.ts",

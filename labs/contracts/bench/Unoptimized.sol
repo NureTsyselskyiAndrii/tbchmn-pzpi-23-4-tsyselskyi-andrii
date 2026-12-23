@@ -48,3 +48,13 @@ contract SelectorHarness is ProposerSelector {
         return _find(point);
     }
 }
+
+/// @title Вибір автора часткою загальної ваги замість остачі, лише для порівняння стійкості
+contract ScaledSelector is ProposerSelector {
+    constructor(address admin, address firstOracle, uint64 epochDuration, uint64 roundEpochs) ProposerSelector(admin, firstOracle, epochDuration, roundEpochs) {}
+
+    function previewScaled(uint8 slot) external view returns (uint32) {
+        uint256 share = uint128(uint256(keccak256(abi.encode(blockhash(seedBlock), slot))));
+        return _find((share * totalWeight()) >> 128);
+    }
+}

@@ -18,6 +18,19 @@ WINDOW = 64
 CHANNELS = ["missed", "assigned", "blocks_missed", "double_signs", "delay", "no_delay", "peers", "no_peers", "client_lag", "client_miss"]
 
 
+def channels(log: pd.DataFrame, validators: pd.DataFrame) -> np.ndarray:
+    count = len(validators)
+    wide = lambda name: log[name].to_numpy(dtype=float).reshape(-1, count)
+    delay, peers, missed = wide("delay"), wide("peers"), wide("missed")
+    client = validators["client"].to_numpy()
+    same = np.stack([missed[:, client == c].mean(axis=1) for c in client], axis=1)
+    return np.stack([
+        missed, wide("assigned"), wide("blocks_missed"), wide("double_signs"),
+        np.nan_to_num(np.log(delay)), np.isnan(delay), (np.nan_to_num(peers, nan=55) - 55) / 15, np.isnan(peers),
+        np.log1p(wide("client_lag")) / 5, same,
+    ], axis=2).astype("float32")
+
+
 def network(seed: int) -> tuple[pd.DataFrame, np.ndarray]:
     table_path, raw_path = CACHE / f"{seed}.pkl", CACHE / f"{seed}.npy"
     if table_path.exists() and raw_path.exists():
@@ -33,15 +46,7 @@ def network(seed: int) -> tuple[pd.DataFrame, np.ndarray]:
     table["state"] = states[table["epoch"], table["validator"]]
     table["client"] = validators["client"].to_numpy()[table["validator"]]
     table["seed"] = seed
-    delay, peers = wide("delay"), wide("peers")
-    client = validators["client"].to_numpy()
-    missed = wide("missed")
-    same = np.stack([missed[:, client == c].mean(axis=1) for c in client], axis=1)
-    raw = np.stack([
-        missed, wide("assigned"), wide("blocks_missed"), wide("double_signs"),
-        np.nan_to_num(np.log(delay)), np.isnan(delay), (np.nan_to_num(peers, nan=55) - 55) / 15, np.isnan(peers),
-        np.log1p(wide("client_lag")) / 5, same,
-    ], axis=2).astype("float32")
+    raw = channels(log, validators)
     CACHE.mkdir(parents=True, exist_ok=True)
     table.to_pickle(table_path)
     np.save(raw_path, raw)

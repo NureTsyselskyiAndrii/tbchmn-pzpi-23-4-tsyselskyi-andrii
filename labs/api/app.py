@@ -6,9 +6,12 @@ import time
 from pathlib import Path
 
 import uvicorn
+from eth_account import Account
+from eth_account.messages import encode_defunct
 from fastapi import FastAPI, HTTPException, Request, Response
 from fastapi.responses import FileResponse, StreamingResponse
 from pydantic import BaseModel, Field
+from web3 import Web3
 
 from oracle import config as settings
 from oracle.model import Model, sha256
@@ -20,12 +23,15 @@ HASH = r"^0x[0-9a-f]{64}$"
 HEADERS = {"X-Content-Type-Options": "nosniff", "X-Frame-Options": "DENY", "Referrer-Policy": "no-referrer"}
 ASSETS = {"app.js": "text/javascript", "lib.js": "text/javascript", "views.js": "text/javascript", "style.css": "text/css", "ethers.js": "text/javascript"}
 ALIVE = 60
+APPEALS_PER_CASE = 5
+OPENED = 1
 
 
 class Appeal(BaseModel):
     caseId: int = Field(ge=1, le=2**32)
     validatorId: int = Field(ge=1, le=1023)
     text: str = Field(min_length=10, max_length=2000)
+    signature: str = Field(pattern=r"^0x[0-9a-fA-F]{130}$")
 
 
 class Stored(BaseModel):
@@ -73,6 +79,10 @@ class Recalculated(BaseModel):
     result: str
 
 
+def appeal_message(appeal: Appeal) -> str:
+    return f"Апеляція у справі {appeal.caseId}, валідатор {appeal.validatorId}\n\n{appeal.text}"
+
+
 def create(config, store: Store) -> FastAPI:
     models: dict[str, Model] = {}
     cache: dict[int, Decision] = {}
@@ -89,6 +99,17 @@ def create(config, store: Store) -> FastAPI:
         if not request.url.path.startswith(("/docs", "/openapi")):
             response.headers["Content-Security-Policy"] = f"default-src 'self'; connect-src 'self' {config.browser_rpc}; img-src 'self' data:; style-src 'self'; frame-ancestors 'none'"
         return response
+
+    def case_of(appeal: Appeal) -> tuple[int, int, str]:
+        for url in config.rpc_urls:
+            node = Web3(Web3.HTTPProvider(url, request_kwargs={"timeout": 10}))
+            view = lambda name: node.eth.contract(address=config.address(name), abi=config.abis[name]).functions
+            try:
+                item = view("SlashingCourt").caseOf(appeal.caseId).call()
+                return item[2], item[3], view("StakeManager").validatorOf(appeal.validatorId).call()[0]
+            except Exception:
+                continue
+        raise HTTPException(503, "Мережа недоступна, спробуйте пізніше")
 
     def file(digest: str) -> bytes:
         content = store.get(digest)
@@ -204,9 +225,18 @@ def create(config, store: Store) -> FastAPI:
 
     @app.post("/api/files", tags=["файли"], summary="Зберегти пояснення до апеляції", status_code=201, response_model=Stored)
     def put_file(appeal: Appeal):
-        if store.one("SELECT count(*) AS n FROM files WHERE name LIKE 'appeal-%'")["n"] >= 1000:
-            raise HTTPException(429, "Сховище пояснень заповнене")
-        content = json.dumps(appeal.model_dump(), ensure_ascii=False, indent=2).encode()
+        subject, status, owner = case_of(appeal)
+        if subject != appeal.validatorId or status != OPENED:
+            raise HTTPException(409, "Для цієї справи апеляцію подати не можна")
+        try:
+            author = Account.recover_message(encode_defunct(text=appeal_message(appeal)), signature=appeal.signature)
+        except Exception as error:
+            raise HTTPException(403, "Підпис неправильний") from error
+        if author != owner:
+            raise HTTPException(403, "Пояснення має підписати власник валідатора")
+        if store.one("SELECT count(*) AS n FROM files WHERE name = ?", f"appeal-{appeal.caseId}.json")["n"] >= APPEALS_PER_CASE:
+            raise HTTPException(429, "Забагато пояснень до однієї справи")
+        content = json.dumps(appeal.model_dump(exclude={"signature"}), ensure_ascii=False, indent=2).encode()
         return Stored(hash=store.put(f"appeal-{appeal.caseId}.json", content))
 
     @app.get("/", include_in_schema=False)

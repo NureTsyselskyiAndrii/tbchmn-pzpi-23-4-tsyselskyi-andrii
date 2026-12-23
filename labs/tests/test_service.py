@@ -1,4 +1,5 @@
 import json
+import sqlite3
 import tempfile
 import unittest
 from pathlib import Path
@@ -121,6 +122,36 @@ class ServiceTest(unittest.TestCase):
         self.oracle.tick()
         self.assertEqual(self.submitted(), 1)
 
+    def test_dead_node_is_left_for_spare_one(self):
+        self.chain.epoch()
+        self.oracle = self.start([Flaky(self.chain.web3, {"left": 10**6}), self.chain.web3])
+        self.oracle.tick()
+        self.assertEqual(self.submitted(), 1)
+        self.assertEqual(self.waits, [1])
+
+    def test_rejected_transaction_does_not_block_next_round(self):
+        self.chain.epoch()
+        self.oracle.scan()
+        self.oracle.handle(self.store.one("SELECT * FROM events"))
+        self.chain.send(self.chain.selector.functions.pause())
+        self.oracle.tick()
+        self.assertEqual(self.store.one("SELECT status FROM rounds")["status"], "failed")
+        self.assertIn("Транзакцію відхилено", self.actions())
+        self.chain.send(self.chain.selector.functions.unpause())
+        self.round()
+        self.assertEqual(self.submitted(), 1)
+        self.assertEqual(self.status(), ["failed", "done"])
+
+    def test_locked_database_does_not_stop_oracle(self):
+        self.chain.epoch()
+        self.store.db.execute("PRAGMA busy_timeout = 50")
+        other = sqlite3.connect(self.path, isolation_level=None)
+        self.addCleanup(other.close)
+        other.execute("BEGIN IMMEDIATE")
+        self.assertEqual(self.oracle.tick(), 0)
+        other.execute("ROLLBACK")
+        self.assertEqual(self.oracle.tick(), 1)
+
     def test_stuck_transaction_is_replaced_with_same_nonce(self):
         self.chain.epoch()
         self.chain.rpc("evm_setAutomine", False)
@@ -195,6 +226,7 @@ class ApiTest(unittest.TestCase):
         chain.epoch()
         oracle.tick()
         cls.chain = chain
+        cls.case = chain.accuse(1)
         cls.api = TestClient(create(config, cls.store))
 
     def get(self, path, code=200):
@@ -262,16 +294,28 @@ class ApiTest(unittest.TestCase):
         self.assertEqual(body["features"], MODEL.features)
 
     def test_appeal_is_stored_by_hash(self):
-        answer = self.api.post("/api/files", json={"caseId": 1, "validatorId": 2, "text": "Запасний вузол мав той самий ключ"})
+        answer = self.api.post("/api/files", json=self.chain.appeal(self.case, 2, "Запасний вузол мав той самий ключ"))
         self.assertEqual(answer.status_code, 201)
         digest = answer.json()["hash"]
         self.assertEqual(sha256(self.get(f"/api/files/{digest}").content), digest)
         self.assertTrue(cid_of(digest).startswith("bafkrei"))
 
     def test_wrong_appeal_is_refused(self):
-        self.assertEqual(self.api.post("/api/files", json={"caseId": 1, "validatorId": 2, "text": "ні"}).status_code, 422)
-        self.assertEqual(self.api.post("/api/files", json={"caseId": 0, "validatorId": 2, "text": "достатньо довгий текст"}).status_code, 422)
-        self.assertEqual(self.api.post("/api/files", json={"caseId": 1, "validatorId": 2, "text": "я" * 30000}).status_code, 413)
+        code = lambda body: self.api.post("/api/files", json=body).status_code
+        good = self.chain.appeal(self.case, 2, "достатньо довгий текст")
+        self.assertEqual(code({**good, "text": "ні"}), 422)
+        self.assertEqual(code({**good, "caseId": 0}), 422)
+        self.assertEqual(code({**good, "text": "я" * 30000}), 413)
+        self.assertEqual(code({k: v for k, v in good.items() if k != "signature"}), 422)
+        self.assertEqual(code({**good, "text": "інший текст із тим самим підписом"}), 403)
+        self.assertEqual(code(self.chain.appeal(self.case, 2, "чужа адреса пише пояснення", sender=4)), 403)
+        self.assertEqual(code(self.chain.appeal(self.case + 5, 2, "справи з таким номером немає")), 409)
+        self.assertEqual(code(self.chain.appeal(self.case, 1, "валідатор не з цієї справи")), 409)
+
+    def test_owner_cannot_flood_storage(self):
+        codes = [self.api.post("/api/files", json=self.chain.appeal(self.case, 2, f"пояснення номер {i}")).status_code for i in range(8)]
+        self.assertEqual(codes[-1], 429)
+        self.assertLessEqual(codes.count(201), 5)
 
     def test_openapi_and_pages(self):
         paths = self.get("/openapi.json").json()["paths"]

@@ -83,6 +83,7 @@ class Store:
         with self.lock:
             self.db.execute("BEGIN IMMEDIATE")
             try:
+                self.db.execute("DELETE FROM rounds WHERE round = ? AND status = 'failed'", (row["round"],))
                 self.db.execute("INSERT INTO rounds (round, epoch, event, model_hash, input_hash, nonce, hashes, raw, status, sent_at, details) VALUES (:round, :epoch, :event, :model_hash, :input_hash, :nonce, :hashes, :raw, 'prepared', :sent_at, :details)", row)
                 self.db.execute("UPDATE events SET status = 'working' WHERE id = ?", (row["event"],))
                 self.db.execute("COMMIT")
