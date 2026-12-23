@@ -1,0 +1,11 @@
+FROM node:24-slim
+WORKDIR /app
+COPY package.json package-lock.json ./
+RUN npm ci --no-audit --no-fund
+COPY hardhat.config.ts ./
+COPY contracts ./contracts
+COPY scripts ./scripts
+COPY models ./models
+RUN npx hardhat build
+ENV DEMO=1 HARDHAT_DISABLE_TELEMETRY_PROMPT=true
+CMD ["sh", "scripts/chain.sh"]

@@ -37,7 +37,11 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: '3.14' }
-      - run: pip install -r requirements.txt
+      - uses: actions/setup-node@v4
+        with: { node-version: 24, cache: npm, cache-dependency-path: labs/package-lock.json }
+      - run: npm ci
+      - run: npx hardhat build
+      - run: pip install -r requirements-dev.txt --extra-index-url https://download.pytorch.org/whl/cpu
       - run: python -m unittest
       - run: python -m simulator --epochs 1000 --out /tmp/data
   contracts:
@@ -63,3 +67,12 @@ jobs:
           solc-select install 0.8.28
           solc-select use 0.8.28
       - run: npm run slither
+  compose:
+    runs-on: ubuntu-latest
+    defaults: { run: { working-directory: labs } }
+    steps:
+      - uses: actions/checkout@v4
+      - run: docker compose up --build --wait --wait-timeout 300
+      - run: timeout 60 bash -c 'until curl -fs http://127.0.0.1:8000/api/oracle; do sleep 2; done'
+      - if: failure()
+        run: docker compose logs

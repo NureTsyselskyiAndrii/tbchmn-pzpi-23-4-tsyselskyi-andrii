@@ -1,4 +1,7 @@
 .env
+.env.localhost
+.env.sepolia
+keys/
 node_modules/
 artifacts/
 cache/
@@ -14,3 +17,4 @@ data/hidden.csv.gz
 storage/
 deployments/localhost*
 types/
+data/cache/

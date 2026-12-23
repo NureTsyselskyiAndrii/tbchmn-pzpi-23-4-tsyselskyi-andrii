@@ -3,7 +3,9 @@
   "version": "1.0.0",
   "private": true,
   "type": "module",
-  "engines": { "node": ">=24" },
+  "engines": {
+    "node": ">=24"
+  },
   "scripts": {
     "build": "hardhat build",
     "test": "hardhat test mocha",
@@ -25,7 +27,16 @@
     "integrity:sepolia": "hardhat run scripts/integrity.ts --network sepolia",
     "all:local": "hardhat run scripts/all.ts --network localhost",
     "all:sepolia": "hardhat run scripts/all.ts --network sepolia",
-    "verify:sepolia": "node scripts/verify-blockscout.ts"
+    "verify:sepolia": "node scripts/verify-blockscout.ts",
+    "abi": "hardhat run scripts/abi.ts",
+    "model:local": "hardhat run scripts/model.ts --network localhost",
+    "evidence:local": "hardhat run scripts/evidence.ts --network localhost",
+    "key:local": "hardhat run scripts/oracle-key.ts --network localhost",
+    "model:sepolia": "hardhat run scripts/model.ts --network sepolia",
+    "evidence:sepolia": "hardhat run scripts/evidence.ts --network sepolia",
+    "connect:local": "hardhat run scripts/connect.ts --network localhost",
+    "connect:sepolia": "hardhat run scripts/connect.ts --network sepolia",
+    "key:sepolia": "hardhat run scripts/oracle-key.ts --network sepolia"
   },
   "devDependencies": {
     "@nomicfoundation/hardhat-toolbox-mocha-ethers": "4.0.0",

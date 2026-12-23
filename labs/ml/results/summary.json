@@ -1,0 +1,98 @@
+{
+  "version": 1,
+  "model": "models/boosting-v1.json",
+  "sha256": "0x9151d8a57ce2bcd1c690ec08f1e500ba62fe5065f543810bec89f6591e63d09f",
+  "rule": "miss_3",
+  "best": {
+    "logistic": {
+      "alpha": 1,
+      "class_weight": null
+    },
+    "forest": {
+      "n_estimators": 200,
+      "min_samples_leaf": 50,
+      "max_features": 6
+    },
+    "boosting": {
+      "learning_rate": 0.08,
+      "max_leaf_nodes": 16,
+      "min_samples_leaf": 50,
+      "l2_regularization": 0.0,
+      "max_iter": 100
+    }
+  },
+  "choice": {
+    "лідер на валідації": "gru",
+    "відставання": {
+      "rule": [
+        0.1555,
+        0.1658,
+        0.1768
+      ],
+      "logistic": [
+        0.0285,
+        0.0382,
+        0.0479
+      ],
+      "forest": [
+        0.0018,
+        0.0117,
+        0.0212
+      ],
+      "boosting": [
+        0.002,
+        0.0105,
+        0.0193
+      ],
+      "gru": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "difference": {
+    "boosting - rule": [
+      0.1501,
+      0.158,
+      0.1644
+    ],
+    "boosting - logistic": [
+      0.0195,
+      0.0248,
+      0.03
+    ],
+    "boosting - forest": [
+      -0.0039,
+      -0.0003,
+      0.0037
+    ],
+    "boosting - gru": [
+      -0.0205,
+      -0.0153,
+      -0.0083
+    ]
+  },
+  "ceiling_pr_auc": 0.5654,
+  "export_gap": 0.0,
+  "libraries": {
+    "python": "3.14.6",
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "scikit-learn": "1.10.0",
+    "torch": "2.16.0+cpu"
+  },
+  "channels": [
+    "missed",
+    "assigned",
+    "blocks_missed",
+    "double_signs",
+    "delay",
+    "no_delay",
+    "peers",
+    "no_peers",
+    "client_lag",
+    "client_miss"
+  ],
+  "seconds": 469
+}

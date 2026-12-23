@@ -1,14 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" width="900" height="560" font-family="Arial, sans-serif"><defs><marker id="open" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M1 1L11 6L1 11" fill="none" stroke="#4a5663" stroke-width="1.5"/></marker><marker id="full" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M1 1L11 6L1 11Z" fill="#4a5663" stroke="#4a5663" stroke-width="1.5"/></marker></defs><rect width="100%" height="100%" fill="#fff"/><rect x="5" y="5" width="890" height="235" rx="8" fill="#f4f6f8" stroke="#4a5663" stroke-width="1.4" stroke-dasharray="7 5"/>
-<text x="17" y="26" font-size="15" text-anchor="start" fill="#33404d" font-weight="600">Навчання (раз на версію)</text>
+<text x="17" y="26" font-size="15" text-anchor="start" fill="#33404d" font-weight="600">Навчання: python -m ml</text>
 <rect x="15" y="35" width="190" height="76" rx="4" fill="#fff" stroke="#4a5663" stroke-width="1.4"/>
-<text x="110.0" y="69.0125" font-size="14.5" text-anchor="middle" fill="#1c2530" font-weight="600">Журнал епох</text>
-<text x="110.0" y="87.1375" font-size="13.0" text-anchor="middle" fill="#1c2530">500 000 рядків</text>
+<text x="110.0" y="69.0125" font-size="14.5" text-anchor="middle" fill="#1c2530" font-weight="600">14 мереж</text>
+<text x="110.0" y="87.1375" font-size="13.0" text-anchor="middle" fill="#1c2530">симулятор, зерна</text>
 <rect x="238" y="35" width="190" height="76" rx="4" fill="#fff" stroke="#4a5663" stroke-width="1.4"/>
 <text x="333.0" y="69.0125" font-size="14.5" text-anchor="middle" fill="#1c2530" font-weight="600">Очищення</text>
 <text x="333.0" y="87.1375" font-size="13.0" text-anchor="middle" fill="#1c2530">пропуски, дублікати</text>
 <rect x="461" y="35" width="190" height="76" rx="4" fill="#fff" stroke="#4a5663" stroke-width="1.4"/>
 <text x="556.0" y="69.0125" font-size="14.5" text-anchor="middle" fill="#1c2530" font-weight="600">Ознаки</text>
-<text x="556.0" y="87.1375" font-size="13.0" text-anchor="middle" fill="#1c2530">17, лише минуле</text>
+<text x="556.0" y="87.1375" font-size="13.0" text-anchor="middle" fill="#1c2530">18, лише минуле</text>
 <rect x="684" y="35" width="190" height="76" rx="4" fill="#fff" stroke="#4a5663" stroke-width="1.4"/>
 <text x="779.0" y="69.0125" font-size="14.5" text-anchor="middle" fill="#1c2530" font-weight="600">Мітка</text>
 <text x="779.0" y="87.1375" font-size="13.0" text-anchor="middle" fill="#1c2530">наступні 20 епох</text>
@@ -16,23 +16,23 @@
 <path d="M428 73.0L461 73.0" fill="none" stroke="#4a5663" stroke-width="1.5" marker-end="url(#open)"/>
 <path d="M651 73.0L684 73.0" fill="none" stroke="#4a5663" stroke-width="1.5" marker-end="url(#open)"/>
 <rect x="15" y="145" width="190" height="76" rx="4" fill="#fff" stroke="#4a5663" stroke-width="1.4"/>
-<text x="110.0" y="179.0125" font-size="14.5" text-anchor="middle" fill="#1c2530" font-weight="600">registerModel</text>
-<text x="110.0" y="197.1375" font-size="13.0" text-anchor="middle" fill="#1c2530">activateModel</text>
+<text x="110.0" y="179.0125" font-size="14.5" text-anchor="middle" fill="#1c2530" font-weight="600">Реєстрація</text>
+<text x="110.0" y="197.1375" font-size="13.0" text-anchor="middle" fill="#1c2530">хеш у контракті</text>
 <rect x="238" y="145" width="190" height="76" rx="4" fill="#fff" stroke="#4a5663" stroke-width="1.4"/>
-<text x="333.0" y="179.0125" font-size="14.5" text-anchor="middle" fill="#1c2530" font-weight="600">Модель і картка</text>
-<text x="333.0" y="197.1375" font-size="13.0" text-anchor="middle" fill="#1c2530">SHA-256, CID</text>
+<text x="333.0" y="179.0125" font-size="14.5" text-anchor="middle" fill="#1c2530" font-weight="600">Експорт у JSON</text>
+<text x="333.0" y="197.1375" font-size="13.0" text-anchor="middle" fill="#1c2530">картка моделі</text>
 <rect x="461" y="145" width="190" height="76" rx="4" fill="#fff" stroke="#4a5663" stroke-width="1.4"/>
-<text x="556.0" y="179.0125" font-size="14.5" text-anchor="middle" fill="#1c2530" font-weight="600">Вибір порога</text>
-<text x="556.0" y="197.1375" font-size="13.0" text-anchor="middle" fill="#1c2530">калібрування</text>
+<text x="556.0" y="179.0125" font-size="14.5" text-anchor="middle" fill="#1c2530" font-weight="600">П&#x27;ять моделей</text>
+<text x="556.0" y="197.1375" font-size="13.0" text-anchor="middle" fill="#1c2530">підбір, вибір, тест</text>
 <rect x="684" y="145" width="190" height="76" rx="4" fill="#fff" stroke="#4a5663" stroke-width="1.4"/>
-<text x="779.0" y="179.0125" font-size="14.5" text-anchor="middle" fill="#1c2530" font-weight="600">Поділ за часом</text>
-<text x="779.0" y="197.1375" font-size="13.0" text-anchor="middle" fill="#1c2530">пропуск 20 епох</text>
-<path d="M684 183L651 183" fill="none" stroke="#4a5663" stroke-width="1.5" marker-end="url(#open)"/>
-<path d="M461 183L428 183" fill="none" stroke="#4a5663" stroke-width="1.5" marker-end="url(#open)"/>
-<path d="M238 183L205 183" fill="none" stroke="#4a5663" stroke-width="1.5" marker-end="url(#open)"/>
+<text x="779.0" y="179.0125" font-size="14.5" text-anchor="middle" fill="#1c2530" font-weight="600">Поділ</text>
+<text x="779.0" y="197.1375" font-size="13.0" text-anchor="middle" fill="#1c2530">за мережами</text>
+<path d="M238 183.0L205 183.0" fill="none" stroke="#4a5663" stroke-width="1.5" marker-end="url(#open)"/>
+<path d="M461 183.0L428 183.0" fill="none" stroke="#4a5663" stroke-width="1.5" marker-end="url(#open)"/>
+<path d="M684 183.0L651 183.0" fill="none" stroke="#4a5663" stroke-width="1.5" marker-end="url(#open)"/>
 <path d="M779.0 111L779.0 145" fill="none" stroke="#4a5663" stroke-width="1.5" marker-end="url(#open)"/>
 <rect x="5" y="275" width="890" height="275" rx="8" fill="#e3eefb" stroke="#4a5663" stroke-width="1.4" stroke-dasharray="7 5"/>
-<text x="17" y="296" font-size="15" text-anchor="start" fill="#33404d" font-weight="600">Робота (кожні 20 епох)</text>
+<text x="17" y="296" font-size="15" text-anchor="start" fill="#33404d" font-weight="600">Робота: подія EpochStarted</text>
 <rect x="15" y="310" width="190" height="76" rx="4" fill="#fff" stroke="#4a5663" stroke-width="1.4"/>
 <text x="110.0" y="344.0125" font-size="14.5" text-anchor="middle" fill="#1c2530" font-weight="600">Телеметрія</text>
 <text x="110.0" y="362.1375" font-size="13.0" text-anchor="middle" fill="#1c2530">останні 200 епох</text>
@@ -40,8 +40,8 @@
 <text x="333.0" y="344.0125" font-size="14.5" text-anchor="middle" fill="#1c2530" font-weight="600">Ті самі ознаки</text>
 <text x="333.0" y="362.1375" font-size="13.0" text-anchor="middle" fill="#1c2530">код спільний</text>
 <rect x="461" y="310" width="190" height="76" rx="4" fill="#fff" stroke="#4a5663" stroke-width="1.4"/>
-<text x="556.0" y="344.0125" font-size="14.5" text-anchor="middle" fill="#1c2530" font-weight="600">Імовірність збою p</text>
-<text x="556.0" y="362.1375" font-size="13.0" text-anchor="middle" fill="#1c2530">скорінг</text>
+<text x="556.0" y="344.0125" font-size="14.5" text-anchor="middle" fill="#1c2530" font-weight="600">Ймовірність збою p</text>
+<text x="556.0" y="362.1375" font-size="13.0" text-anchor="middle" fill="#1c2530">чинники, межі</text>
 <rect x="684" y="310" width="190" height="76" rx="4" fill="#fff" stroke="#4a5663" stroke-width="1.4"/>
 <text x="779.0" y="344.0125" font-size="14.5" text-anchor="middle" fill="#1c2530" font-weight="600">target</text>
 <text x="779.0" y="362.1375" font-size="13.0" text-anchor="middle" fill="#1c2530">10000 · (1 – p)</text>
@@ -59,11 +59,11 @@
 <text x="556.0" y="487.1375" font-size="13.0" text-anchor="middle" fill="#1c2530">транзакція оракула</text>
 <rect x="684" y="435" width="190" height="76" rx="4" fill="#fff" stroke="#4a5663" stroke-width="1.4"/>
 <text x="779.0" y="469.0125" font-size="14.5" text-anchor="middle" fill="#1c2530" font-weight="600">Файл раунду</text>
-<text x="779.0" y="487.1375" font-size="13.0" text-anchor="middle" fill="#1c2530">IPFS, inputHash</text>
-<path d="M684 473L651 473" fill="none" stroke="#4a5663" stroke-width="1.5" marker-end="url(#open)"/>
-<path d="M461 473L428 473" fill="none" stroke="#4a5663" stroke-width="1.5" marker-end="url(#open)"/>
-<path d="M238 473L205 473" fill="none" stroke="#4a5663" stroke-width="1.5" marker-end="url(#open)"/>
+<text x="779.0" y="487.1375" font-size="13.0" text-anchor="middle" fill="#1c2530">SQLite, inputHash</text>
+<path d="M238 473.0L205 473.0" fill="none" stroke="#4a5663" stroke-width="1.5" marker-end="url(#open)"/>
+<path d="M461 473.0L428 473.0" fill="none" stroke="#4a5663" stroke-width="1.5" marker-end="url(#open)"/>
+<path d="M684 473.0L651 473.0" fill="none" stroke="#4a5663" stroke-width="1.5" marker-end="url(#open)"/>
 <path d="M779.0 386L779.0 435" fill="none" stroke="#4a5663" stroke-width="1.5" marker-end="url(#open)"/>
 <path d="M333.0 221L333.0 258L556.0 258L556.0 310" fill="none" stroke="#4a5663" stroke-width="1.5" marker-end="url(#open)"/>
-<rect x="473" y="251" width="93" height="16" fill="#fff"/>
-<text x="520" y="262.0" font-size="13.5" text-anchor="middle" fill="#1c2530">model.joblib</text></svg>
+<rect x="384" y="251" width="123" height="16" fill="#fff"/>
+<text x="445" y="262.0" font-size="13.5" text-anchor="middle" fill="#1c2530">boosting-v1.json</text></svg>

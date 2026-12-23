@@ -1,0 +1,13 @@
+**
+!package.json
+!package-lock.json
+!hardhat.config.ts
+!contracts/**
+!scripts/**
+!api/**
+!oracle/**
+!simulator/**
+!web/**
+!models/**
+!requirements.txt
+**/__pycache__

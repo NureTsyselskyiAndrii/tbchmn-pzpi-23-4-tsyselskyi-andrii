@@ -1,82 +1,94 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 867" width="900" height="867" font-family="Arial, sans-serif"><defs><marker id="open" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M1 1L11 6L1 11" fill="none" stroke="#4a5663" stroke-width="1.5"/></marker><marker id="full" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M1 1L11 6L1 11Z" fill="#4a5663" stroke="#4a5663" stroke-width="1.5"/></marker></defs><rect width="100%" height="100%" fill="#fff"/><rect x="12" y="480" width="876" height="245" fill="#fafbfc" stroke="#4a5663" stroke-width="1.2"/>
-<path d="M70.0 54V861" stroke="#8a95a1" stroke-width="1.2" stroke-dasharray="5 5"/><path d="M222.0 54V861" stroke="#8a95a1" stroke-width="1.2" stroke-dasharray="5 5"/><path d="M374.0 54V861" stroke="#8a95a1" stroke-width="1.2" stroke-dasharray="5 5"/><path d="M526.0 54V861" stroke="#8a95a1" stroke-width="1.2" stroke-dasharray="5 5"/><path d="M678.0 54V861" stroke="#8a95a1" stroke-width="1.2" stroke-dasharray="5 5"/><path d="M830.0 54V861" stroke="#8a95a1" stroke-width="1.2" stroke-dasharray="5 5"/>
-<path d="M70.0 93L222.0 93" fill="none" stroke="#4a5663" stroke-width="1.5" marker-end="url(#full)"/>
-<rect x="30" y="109" width="840" height="24" rx="2" fill="#fff7dc" stroke="#c9b458" stroke-width="1.4"/>
-<text x="450.0" y="126" font-size="13.3" text-anchor="middle" fill="#1c2530">Кожні 20 епох</text>
-<path d="M374.0 176L222.0 176" fill="none" stroke="#4a5663" stroke-width="1.5" marker-end="url(#full)"/>
-<path d="M222.0 210L374.0 210" fill="none" stroke="#4a5663" stroke-width="1.5" stroke-dasharray="6 4" marker-end="url(#open)"/>
-<path d="M374.0 244L408.0 244L408.0 261L374.0 261" fill="none" stroke="#4a5663" stroke-width="1.5" marker-end="url(#open)"/>
-<path d="M374.0 285L526.0 285" fill="none" stroke="#4a5663" stroke-width="1.5" marker-end="url(#full)"/>
-<path d="M526.0 319L374.0 319" fill="none" stroke="#4a5663" stroke-width="1.5" stroke-dasharray="6 4" marker-end="url(#open)"/>
-<path d="M374.0 353L408.0 353L408.0 370L374.0 370" fill="none" stroke="#4a5663" stroke-width="1.5" marker-end="url(#open)"/>
-<path d="M374.0 394L678.0 394" fill="none" stroke="#4a5663" stroke-width="1.5" marker-end="url(#full)"/>
-<path d="M678.0 428L374.0 428" fill="none" stroke="#4a5663" stroke-width="1.5" stroke-dasharray="6 4" marker-end="url(#open)"/>
-<path d="M374.0 462L830.0 462" fill="none" stroke="#4a5663" stroke-width="1.5" marker-end="url(#full)"/>
-<path d="M830.0 526L864.0 526L864.0 543L830.0 543" fill="none" stroke="#4a5663" stroke-width="1.5" marker-end="url(#open)"/>
-<path d="M830.0 567L374.0 567" fill="none" stroke="#4a5663" stroke-width="1.5" stroke-dasharray="6 4" marker-end="url(#open)"/>
-<path d="M374.0 601L222.0 601" fill="none" stroke="#4a5663" stroke-width="1.5" marker-end="url(#full)"/>
-<path d="M12 621L888 621" fill="none" stroke="#4a5663" stroke-width="1.5" stroke-dasharray="6 4"/>
-<path d="M830.0 669L374.0 669" fill="none" stroke="#4a5663" stroke-width="1.5" stroke-dasharray="6 4" marker-end="url(#open)"/>
-<path d="M374.0 703L830.0 703" fill="none" stroke="#4a5663" stroke-width="1.5" marker-end="url(#full)"/>
-<rect x="12" y="480" width="44" height="21" rx="0" fill="#f4f6f8" stroke="#4a5663" stroke-width="1.4"/>
-<text x="34" y="495" font-size="13.3" text-anchor="middle" fill="#1c2530" font-weight="600">alt</text>
-<rect x="30" y="741" width="840" height="24" rx="2" fill="#fff7dc" stroke="#c9b458" stroke-width="1.4"/>
-<text x="450.0" y="758" font-size="13.3" text-anchor="middle" fill="#1c2530">Далі вибір автора враховує нову вагу</text>
-<path d="M70.0 793L830.0 793" fill="none" stroke="#4a5663" stroke-width="1.5" marker-end="url(#full)"/>
-<path d="M830.0 827L70.0 827" fill="none" stroke="#4a5663" stroke-width="1.5" stroke-dasharray="6 4" marker-end="url(#open)"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 973" width="900" height="973" font-family="Arial, sans-serif"><defs><marker id="open" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M1 1L11 6L1 11" fill="none" stroke="#4a5663" stroke-width="1.5"/></marker><marker id="full" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M1 1L11 6L1 11Z" fill="#4a5663" stroke="#4a5663" stroke-width="1.5"/></marker></defs><rect width="100%" height="100%" fill="#fff"/><rect x="12" y="496" width="876" height="294" fill="#fafbfc" stroke="#4a5663" stroke-width="1.2"/>
+<path d="M70.0 54V967" stroke="#8a95a1" stroke-width="1.2" stroke-dasharray="5 5"/><path d="M222.0 54V967" stroke="#8a95a1" stroke-width="1.2" stroke-dasharray="5 5"/><path d="M374.0 54V967" stroke="#8a95a1" stroke-width="1.2" stroke-dasharray="5 5"/><path d="M526.0 54V967" stroke="#8a95a1" stroke-width="1.2" stroke-dasharray="5 5"/><path d="M678.0 54V967" stroke="#8a95a1" stroke-width="1.2" stroke-dasharray="5 5"/><path d="M830.0 54V967" stroke="#8a95a1" stroke-width="1.2" stroke-dasharray="5 5"/>
+<path d="M70.0 78L222.0 78" fill="none" stroke="#4a5663" stroke-width="1.5" marker-end="url(#full)"/>
+<path d="M374.0 127L222.0 127" fill="none" stroke="#4a5663" stroke-width="1.5" marker-end="url(#full)"/>
+<path d="M222.0 176L374.0 176" fill="none" stroke="#4a5663" stroke-width="1.5" stroke-dasharray="6 4" marker-end="url(#open)"/>
+<path d="M374.0 210L830.0 210" fill="none" stroke="#4a5663" stroke-width="1.5" marker-end="url(#full)"/>
+<path d="M374.0 259L222.0 259" fill="none" stroke="#4a5663" stroke-width="1.5" marker-end="url(#full)"/>
+<path d="M374.0 308L526.0 308" fill="none" stroke="#4a5663" stroke-width="1.5" marker-end="url(#full)"/>
+<path d="M526.0 342L374.0 342" fill="none" stroke="#4a5663" stroke-width="1.5" stroke-dasharray="6 4" marker-end="url(#open)"/>
+<path d="M374.0 376L678.0 376" fill="none" stroke="#4a5663" stroke-width="1.5" marker-end="url(#full)"/>
+<path d="M678.0 410L374.0 410" fill="none" stroke="#4a5663" stroke-width="1.5" stroke-dasharray="6 4" marker-end="url(#open)"/>
+<path d="M374.0 444L830.0 444" fill="none" stroke="#4a5663" stroke-width="1.5" marker-end="url(#full)"/>
+<path d="M374.0 478L222.0 478" fill="none" stroke="#4a5663" stroke-width="1.5" marker-end="url(#full)"/>
+<path d="M222.0 542L374.0 542" fill="none" stroke="#4a5663" stroke-width="1.5" stroke-dasharray="6 4" marker-end="url(#open)"/>
+<path d="M374.0 576L830.0 576" fill="none" stroke="#4a5663" stroke-width="1.5" marker-end="url(#full)"/>
+<path d="M12 596L888 596" fill="none" stroke="#4a5663" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M374.0 644L408.0 644L408.0 661L374.0 661" fill="none" stroke="#4a5663" stroke-width="1.5" marker-end="url(#open)"/>
+<path d="M374.0 700L222.0 700" fill="none" stroke="#4a5663" stroke-width="1.5" marker-end="url(#full)"/>
+<path d="M12 720L888 720" fill="none" stroke="#4a5663" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M374.0 768L830.0 768" fill="none" stroke="#4a5663" stroke-width="1.5" marker-end="url(#full)"/>
+<rect x="12" y="496" width="44" height="21" rx="0" fill="#f4f6f8" stroke="#4a5663" stroke-width="1.4"/>
+<text x="34" y="511" font-size="13.3" text-anchor="middle" fill="#1c2530" font-weight="600">alt</text>
+<rect x="30" y="806" width="840" height="24" rx="2" fill="#fff7dc" stroke="#c9b458" stroke-width="1.4"/>
+<text x="450.0" y="823" font-size="13.3" text-anchor="middle" fill="#1c2530">Перевірка цілісності в браузері</text>
+<path d="M70.0 858L222.0 858" fill="none" stroke="#4a5663" stroke-width="1.5" marker-end="url(#full)"/>
+<path d="M70.0 892L830.0 892" fill="none" stroke="#4a5663" stroke-width="1.5" marker-end="url(#full)"/>
+<path d="M70.0 926L104.0 926L104.0 943L70.0 943" fill="none" stroke="#4a5663" stroke-width="1.5" marker-end="url(#open)"/>
 <rect x="4.0" y="10" width="132" height="44" rx="4" fill="#e3eefb" stroke="#4a5663" stroke-width="1.4"/>
-<text x="70.0" y="36.725" font-size="13.5" text-anchor="middle" fill="#1c2530" font-weight="600">Симулятор</text>
+<text x="70.0" y="36.725" font-size="13.5" text-anchor="middle" fill="#1c2530" font-weight="600">Браузер</text>
 <rect x="156.0" y="10" width="132" height="44" rx="4" fill="#e3eefb" stroke="#4a5663" stroke-width="1.4"/>
-<text x="222.0" y="28.2875" font-size="13.5" text-anchor="middle" fill="#1c2530" font-weight="600">Сервер</text>
-<text x="222.0" y="45.1625" font-size="12.0" text-anchor="middle" fill="#1c2530">журнал</text>
+<text x="222.0" y="28.2875" font-size="13.5" text-anchor="middle" fill="#1c2530" font-weight="600">Proposer-</text>
+<text x="222.0" y="45.1625" font-size="12.0" text-anchor="middle" fill="#1c2530">Selector</text>
 <rect x="308.0" y="10" width="132" height="44" rx="4" fill="#e3eefb" stroke="#4a5663" stroke-width="1.4"/>
 <text x="374.0" y="36.725" font-size="13.5" text-anchor="middle" fill="#1c2530" font-weight="600">Оракул</text>
 <rect x="460.0" y="10" width="132" height="44" rx="4" fill="#e3eefb" stroke="#4a5663" stroke-width="1.4"/>
-<text x="526.0" y="36.725" font-size="13.5" text-anchor="middle" fill="#1c2530" font-weight="600">Модель</text>
+<text x="526.0" y="36.725" font-size="13.5" text-anchor="middle" fill="#1c2530" font-weight="600">Телеметрія</text>
 <rect x="612.0" y="10" width="132" height="44" rx="4" fill="#e3eefb" stroke="#4a5663" stroke-width="1.4"/>
-<text x="678.0" y="36.725" font-size="13.5" text-anchor="middle" fill="#1c2530" font-weight="600">IPFS</text>
+<text x="678.0" y="36.725" font-size="13.5" text-anchor="middle" fill="#1c2530" font-weight="600">Модель</text>
 <rect x="764.0" y="10" width="132" height="44" rx="4" fill="#e3eefb" stroke="#4a5663" stroke-width="1.4"/>
-<text x="830.0" y="28.2875" font-size="13.5" text-anchor="middle" fill="#1c2530" font-weight="600">Proposer-</text>
-<text x="830.0" y="45.1625" font-size="12.0" text-anchor="middle" fill="#1c2530">Selector</text>
-<rect x="107" y="61" width="78" height="15" fill="#fff"/>
-<text x="146.0" y="72" font-size="13.3" text-anchor="middle" fill="#1c2530">телеметрія</text>
-<rect x="125" y="76" width="42" height="15" fill="#fff"/>
-<text x="146.0" y="87" font-size="13.3" text-anchor="middle" fill="#1c2530">епохи</text>
-<rect x="263" y="144" width="71" height="15" fill="#fff"/>
-<text x="298.0" y="155" font-size="13.3" text-anchor="middle" fill="#1c2530">журнал за</text>
-<rect x="266" y="159" width="63" height="15" fill="#fff"/>
-<text x="298.0" y="170" font-size="13.3" text-anchor="middle" fill="#1c2530">200 епох</text>
-<rect x="277" y="193" width="42" height="15" fill="#fff"/>
-<text x="298.0" y="204" font-size="13.3" text-anchor="middle" fill="#1c2530">рядки</text>
-<rect x="413" y="246" width="315" height="15" fill="#fff"/>
-<text x="416.0" y="257" font-size="13.3" text-anchor="start" fill="#1c2530">ознаки, канонічний CSV, inputHash = SHA-256</text>
-<rect x="425" y="268" width="49" height="15" fill="#fff"/>
-<text x="450.0" y="279" font-size="13.3" text-anchor="middle" fill="#1c2530">ознаки</text>
-<rect x="425" y="302" width="49" height="15" fill="#fff"/>
-<text x="450.0" y="313" font-size="13.3" text-anchor="middle" fill="#1c2530">p збою</text>
-<rect x="413" y="355" width="178" height="15" fill="#fff"/>
-<text x="416.0" y="366" font-size="13.3" text-anchor="start" fill="#1c2530">target = 10000 · (1 – p)</text>
-<rect x="440" y="377" width="171" height="15" fill="#fff"/>
-<text x="526.0" y="388" font-size="13.3" text-anchor="middle" fill="#1c2530">входи та рішення раунду</text>
-<rect x="512" y="411" width="28" height="15" fill="#fff"/>
-<text x="526.0" y="422" font-size="13.3" text-anchor="middle" fill="#1c2530">CID</text>
-<rect x="358" y="445" width="487" height="15" fill="#fff"/>
-<text x="602.0" y="456" font-size="13.3" text-anchor="middle" fill="#1c2530">submitReputations(round, epoch, modelHash, inputHash, ids, targets)</text>
-<rect x="451" y="528" width="372" height="15" fill="#fff"/>
-<text x="820.0" y="539" font-size="13.3" text-anchor="end" fill="#1c2530">крок не більше –1000 або +250, оновлення дерева ваг</text>
-<rect x="480" y="550" width="243" height="15" fill="#fff"/>
-<text x="602.0" y="561" font-size="13.3" text-anchor="middle" fill="#1c2530">RoundSubmitted, ReputationChanged</text>
-<rect x="245" y="584" width="107" height="15" fill="#fff"/>
-<text x="298.0" y="595" font-size="13.3" text-anchor="middle" fill="#1c2530">раунд записано</text>
-<rect x="21" y="628" width="193" height="15" fill="#fff"/>
-<text x="24" y="639" font-size="13.3" text-anchor="start" fill="#1c2530" font-weight="600">[повтор раунду або зарано]</text>
-<rect x="480" y="652" width="243" height="15" fill="#fff"/>
-<text x="602.0" y="663" font-size="13.3" text-anchor="middle" fill="#1c2530">UnexpectedRound або RoundTooEarly</text>
-<rect x="488" y="686" width="229" height="15" fill="#fff"/>
-<text x="602.0" y="697" font-size="13.3" text-anchor="middle" fill="#1c2530">roundOf(round): чи вже записано</text>
-<rect x="63" y="485" width="344" height="15" fill="#fff"/>
-<text x="66" y="496" font-size="13.3" text-anchor="start" fill="#1c2530" font-weight="600">[модель чинна, раунд наступний, минуло 20 епох]</text>
-<rect x="257" y="776" width="387" height="15" fill="#fff"/>
-<text x="450.0" y="787" font-size="13.3" text-anchor="middle" fill="#1c2530">startEpoch(), у наступних блоках selectProposer(slot)</text>
-<rect x="328" y="810" width="243" height="15" fill="#fff"/>
-<text x="450.0" y="821" font-size="13.3" text-anchor="middle" fill="#1c2530">ProposerSelected(epoch, slot, id)</text></svg>
+<text x="830.0" y="36.725" font-size="13.5" text-anchor="middle" fill="#1c2530" font-weight="600">SQLite</text>
+<rect x="100" y="61" width="92" height="15" fill="#fff"/>
+<text x="146.0" y="72" font-size="13.3" text-anchor="middle" fill="#1c2530">startEpoch()</text>
+<rect x="248" y="95" width="99" height="15" fill="#fff"/>
+<text x="298.0" y="106" font-size="13.3" text-anchor="middle" fill="#1c2530">запит подій з</text>
+<rect x="238" y="110" width="121" height="15" fill="#fff"/>
+<text x="298.0" y="121" font-size="13.3" text-anchor="middle" fill="#1c2530">останнього блоку</text>
+<rect x="252" y="144" width="92" height="15" fill="#fff"/>
+<text x="298.0" y="155" font-size="13.3" text-anchor="middle" fill="#1c2530">EpochStarted</text>
+<rect x="230" y="159" width="135" height="15" fill="#fff"/>
+<text x="298.0" y="170" font-size="13.3" text-anchor="middle" fill="#1c2530">(epoch, seedBlock)</text>
+<rect x="416" y="193" width="372" height="15" fill="#fff"/>
+<text x="602.0" y="204" font-size="13.3" text-anchor="middle" fill="#1c2530">подія в черзі, ключ: хеш транзакції та номер запису</text>
+<rect x="223" y="227" width="150" height="15" fill="#fff"/>
+<text x="298.0" y="238" font-size="13.3" text-anchor="middle" fill="#1c2530">чинна модель, пауза,</text>
+<rect x="245" y="242" width="107" height="15" fill="#fff"/>
+<text x="298.0" y="253" font-size="13.3" text-anchor="middle" fill="#1c2530">адреса оракула</text>
+<rect x="407" y="276" width="85" height="15" fill="#fff"/>
+<text x="450.0" y="287" font-size="13.3" text-anchor="middle" fill="#1c2530">останні 200</text>
+<rect x="433" y="291" width="35" height="15" fill="#fff"/>
+<text x="450.0" y="302" font-size="13.3" text-anchor="middle" fill="#1c2530">епох</text>
+<rect x="425" y="325" width="49" height="15" fill="#fff"/>
+<text x="450.0" y="336" font-size="13.3" text-anchor="middle" fill="#1c2530">журнал</text>
+<rect x="448" y="359" width="157" height="15" fill="#fff"/>
+<text x="526.0" y="370" font-size="13.3" text-anchor="middle" fill="#1c2530">ознаки, перевірка меж</text>
+<rect x="466" y="393" width="121" height="15" fill="#fff"/>
+<text x="526.0" y="404" font-size="13.3" text-anchor="middle" fill="#1c2530">ймовірність збою</text>
+<rect x="448" y="427" width="308" height="15" fill="#fff"/>
+<text x="602.0" y="438" font-size="13.3" text-anchor="middle" fill="#1c2530">файл входу, SHA-256 і підписана транзакція</text>
+<rect x="234" y="461" width="128" height="15" fill="#fff"/>
+<text x="298.0" y="472" font-size="13.3" text-anchor="middle" fill="#1c2530">submitReputations</text>
+<rect x="245" y="525" width="107" height="15" fill="#fff"/>
+<text x="298.0" y="536" font-size="13.3" text-anchor="middle" fill="#1c2530">RoundSubmitted</text>
+<rect x="502" y="559" width="200" height="15" fill="#fff"/>
+<text x="602.0" y="570" font-size="13.3" text-anchor="middle" fill="#1c2530">раунд confirmed, подія done</text>
+<rect x="21" y="603" width="157" height="15" fill="#fff"/>
+<text x="24" y="614" font-size="13.3" text-anchor="start" fill="#1c2530" font-weight="600">[мережа не відповіла]</text>
+<rect x="413" y="646" width="286" height="15" fill="#fff"/>
+<text x="416.0" y="657" font-size="13.3" text-anchor="start" fill="#1c2530">пауза 1, 2, 4, 8, 16 с, інший вузол RPC</text>
+<rect x="234" y="668" width="128" height="15" fill="#fff"/>
+<text x="298.0" y="679" font-size="13.3" text-anchor="middle" fill="#1c2530">та сама підписана</text>
+<rect x="259" y="683" width="78" height="15" fill="#fff"/>
+<text x="298.0" y="694" font-size="13.3" text-anchor="middle" fill="#1c2530">транзакція</text>
+<rect x="21" y="727" width="135" height="15" fill="#fff"/>
+<text x="24" y="738" font-size="13.3" text-anchor="start" fill="#1c2530" font-weight="600">[дані поза межами]</text>
+<rect x="445" y="751" width="315" height="15" fill="#fff"/>
+<text x="602.0" y="762" font-size="13.3" text-anchor="middle" fill="#1c2530">подія rejected, сповіщення, у ланцюг нічого</text>
+<rect x="63" y="501" width="186" height="15" fill="#fff"/>
+<text x="66" y="512" font-size="13.3" text-anchor="start" fill="#1c2530" font-weight="600">[транзакцію підтверджено]</text>
+<rect x="93" y="841" width="107" height="15" fill="#fff"/>
+<text x="146.0" y="852" font-size="13.3" text-anchor="middle" fill="#1c2530">roundOf(round)</text>
+<rect x="278" y="875" width="344" height="15" fill="#fff"/>
+<text x="450.0" y="886" font-size="13.3" text-anchor="middle" fill="#1c2530">файл раунду та повторний розрахунок (через API)</text>
+<rect x="109" y="928" width="279" height="15" fill="#fff"/>
+<text x="112.0" y="939" font-size="13.3" text-anchor="start" fill="#1c2530">SHA-256 файлу порівнюється з inputHash</text></svg>

@@ -7,9 +7,9 @@ export const { ethers, networkName } = await network.create()
 export const local = networkName === 'localhost'
 export const GWEI = 10n ** 9n
 
-export const params = local
+export const params = local && !process.env.DEMO
   ? { epoch: 384, roundEpochs: 20, minStakeGwei: 32n * GWEI, withdrawalDelay: 7 * 86_400, appealWindow: 86_400, rulingWindow: 3 * 86_400, evidenceEpochs: 1350, gasMoney: ethers.parseEther('1') }
-  : { epoch: 24, roundEpochs: 5, minStakeGwei: 1_000_000n, withdrawalDelay: 600, appealWindow: 3600, rulingWindow: 3600, evidenceEpochs: 20, gasMoney: ethers.parseEther('0.002') }
+  : { epoch: local ? 12 : 24, roundEpochs: 5, minStakeGwei: 1_000_000n, withdrawalDelay: 600, appealWindow: 3600, rulingWindow: 3600, evidenceEpochs: 20, gasMoney: ethers.parseEther(local ? '1' : '0.002') }
 
 const read = (path: string) => JSON.parse(readFileSync(path, 'utf8'))
 const write = (path: string, data: unknown) => writeFileSync(path, JSON.stringify(data, null, 2) + '\n')

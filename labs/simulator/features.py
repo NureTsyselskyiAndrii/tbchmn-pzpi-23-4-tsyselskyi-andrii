@@ -17,9 +17,7 @@ def _since(event):
     return np.where(last < 0, WARMUP * 5, np.minimum(index - last, WARMUP * 5))
 
 
-
-
-def build(log: pd.DataFrame, validators: pd.DataFrame) -> pd.DataFrame:
+def history(log: pd.DataFrame, validators: pd.DataFrame) -> tuple[dict, dict]:
     wide = {c: log.pivot(index="epoch", columns="validator", values=c) for c in ["missed", "assigned", "blocks_missed", "double_signs", "delay", "peers", "client_lag"]}
     epochs, n = wide["missed"].shape
     mean = lambda name, w: wide[name].rolling(w, min_periods=max(1, w // 10)).mean()
@@ -28,7 +26,7 @@ def build(log: pd.DataFrame, validators: pd.DataFrame) -> pd.DataFrame:
     assigned = total("assigned", 200)
     raw = wide["missed"].to_numpy()
     operator = validators.set_index("validator")["operator"]
-    values = {
+    return wide, {
         "miss_10": miss_10, "miss_50": miss_50, "miss_200": miss_200, "miss_trend": miss_10 - miss_200,
         "longest_miss_50": _longest(raw), "since_miss": _since(raw),
         "block_miss_200": total("blocks_missed", 200) / assigned.where(assigned > 0),
@@ -40,6 +38,12 @@ def build(log: pd.DataFrame, validators: pd.DataFrame) -> pd.DataFrame:
         "stake": np.tile(validators["stake"].to_numpy(), (epochs, 1)),
         "operator_miss_50": miss_50.T.groupby(operator).transform("mean").T,
     }
+
+
+def build(log: pd.DataFrame, validators: pd.DataFrame) -> pd.DataFrame:
+    wide, values = history(log, validators)
+    epochs, n = wide["missed"].shape
+    operator = validators.set_index("validator")["operator"]
     ahead = lambda name: wide[name][::-1].rolling(HORIZON, min_periods=HORIZON).sum()[::-1].shift(-1)
     misses, signs = ahead("missed"), ahead("double_signs")
     label = ((misses >= FAIL_MISSES) | (signs >= 1)).to_numpy()

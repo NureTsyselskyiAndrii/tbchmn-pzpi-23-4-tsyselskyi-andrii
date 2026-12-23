@@ -1,0 +1,23 @@
+services:
+  chain:
+    build: { context: ., dockerfile: Dockerfile.chain }
+    ports: ["127.0.0.1:8545:8545"]
+    volumes: ["deployments:/app/deployments", "storage:/app/storage", "keys:/app/keys"]
+    environment: { KEY_FILE: keys/oracle.env }
+    healthcheck: { test: ["CMD", "test", "-f", "storage/ready"], interval: 3s, retries: 60 }
+  oracle:
+    build: .
+    command: ["sh", "-c", "set -a; . /keys/oracle.env; exec python -m oracle"]
+    depends_on: { chain: { condition: service_healthy } }
+    environment: { RPC_URLS: "http://chain:8545" }
+    volumes: ["deployments:/app/deployments:ro", "storage:/app/storage", "keys:/keys:ro"]
+    restart: unless-stopped
+  api:
+    build: .
+    command: ["python", "-m", "api"]
+    depends_on: { chain: { condition: service_healthy } }
+    environment: { API_HOST: 0.0.0.0, BROWSER_RPC_URL: "http://127.0.0.1:8545" }
+    ports: ["127.0.0.1:8000:8000"]
+    volumes: ["deployments:/app/deployments:ro", "storage:/app/storage"]
+    restart: unless-stopped
+volumes: { deployments: {}, storage: {}, keys: {} }
